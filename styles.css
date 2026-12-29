@@ -328,7 +328,7 @@ html:has(.home){scroll-padding-bottom:110px}
 .trio h3{font-size:clamp(1.9rem,2.9vw,2.7rem)}
 .trio p{margin:.6rem 0 1.6rem}
 .shot{max-width:360px;width:100%;margin-inline:auto}
-.shot img{width:100%;height:auto;filter:drop-shadow(0 14px 0 rgb(13 13 13/.14))}
+.shot img{width:100%;height:auto}
 @media(max-width:760px){
   .trio{display:flex;gap:1.25rem;padding-bottom:18px;margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);scrollbar-width:none}
   .trio::-webkit-scrollbar{display:none}
