@@ -27,7 +27,8 @@ img,svg{display:block;max-width:100%}
 ul{list-style:none;padding:0}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
-.night :focus-visible,.footer :focus-visible{outline-color:var(--amber)}
+.night :focus-visible,.footer :focus-visible,.road :focus-visible{outline-color:var(--amber)}
+[tabindex="-1"]:focus{outline:0}
 .skip{position:absolute;left:-999px;top:0;z-index:100;background:var(--ink);color:var(--amber);padding:.8rem 1.2rem}
 .skip:focus{left:0}
 .wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
@@ -61,10 +62,11 @@ ul{list-style:none;padding:0}
 .burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .burger[aria-expanded=true] span:nth-child(2){opacity:0}
 .burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(forced-colors:active){.burger span{background:ButtonText}}
 @media(max-width:860px){
   .burger{display:block}
   .links{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;align-items:stretch;gap:0;background:var(--amber);border-bottom:3px solid var(--ink);padding:.5rem var(--gut) 1.25rem;font-size:1.25rem}
-  .links.open{display:flex}
+  .links.open{display:flex;max-height:calc(100vh - 71px);max-height:calc(100dvh - 71px);overflow-y:auto;overscroll-behavior:contain}
   .links a:not(.btn){border-bottom:2px solid rgb(13 13 13/.2)}
   .links .btn{margin-top:1rem;min-height:52px}
 }
@@ -421,7 +423,10 @@ details[open]>summary::after{content:'\2212'}
 @media(max-width:900px){
   .doc{grid-template-columns:minmax(0,1fr);gap:1.6rem}
   .toc{position:static;max-height:none;border:3px solid var(--ink);border-radius:12px;font-size:1rem}
-  .toc summary{display:block;padding:.85rem 1rem;font-weight:700;cursor:pointer}
+  .toc summary{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem;font-weight:700;cursor:pointer;list-style:none}
+  .toc summary::-webkit-details-marker{display:none}
+  .toc summary::after{content:'+';font-weight:800;font-size:1.6rem;line-height:1}
+  .toc[open]>summary::after{content:'\2212'}
   .toc nav{padding:0 .6rem .8rem}
   .toc a{padding-block:.6rem}
 }

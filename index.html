@@ -16,7 +16,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#F5AE38">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=20261229">
 <script>/* A bike swept the last page away, so this one opens from behind it. See script.js */
 try{if(Date.now()-sessionStorage.sweep<8000)document.documentElement.classList.add("arriving");sessionStorage.removeItem("sweep")}catch{}</script>
 </head>
@@ -229,10 +229,10 @@ try{if(Date.now()-sessionStorage.sweep<8000)document.documentElement.classList.a
       <p class="lead">Delivery is a flat $1.99, and free over $25. Try it with your own bag.</p>
       <fieldset class="ways">
         <legend>How are you ordering?<span aria-hidden="true">Delivery</span></legend>
-        <label><input type="radio" name="way" value="me" checked><span>Just me</span><b data-fee="me">$1.99</b></label>
-        <label><input type="radio" name="way" value="first"><span>My first order</span><b data-fee="first">$1.99</b></label>
-        <label><input type="radio" name="way" value="friends"><span>With 3 friends</span><b data-fee="friends">$0.50 each</b></label>
-        <label><input type="radio" name="way" value="plus"><span>With Speedi+</span><b data-fee="plus">Free</b></label>
+        <label><input type="radio" name="way" value="me" autocomplete="off" checked><span>Just me</span><b data-fee="me">$1.99</b></label>
+        <label><input type="radio" name="way" value="first" autocomplete="off"><span>My first order</span><b data-fee="first">$1.99</b></label>
+        <label><input type="radio" name="way" value="friends" autocomplete="off"><span>With 3 friends</span><b data-fee="friends">$0.50 each</b></label>
+        <label><input type="radio" name="way" value="plus" autocomplete="off"><span>With Speedi+</span><b data-fee="plus">Free</b></label>
       </fieldset>
       <p class="note" id="note" aria-live="polite">Delivery is a flat $1.99, and free once your bag reaches $25.</p>
     </div>
@@ -248,7 +248,7 @@ try{if(Date.now()-sessionStorage.sweep<8000)document.documentElement.classList.a
   </div>
 </section>
 
-<!-- SPEEDI 2.0: Bill's real app screens -->
+<!-- SPEEDI 2.0: app screens -->
 <section class="band two-oh" id="app">
   <div class="wrap">
     <h2>Meet Speedi 2.0.</h2>
@@ -407,6 +407,6 @@ try{if(Date.now()-sessionStorage.sweep<8000)document.documentElement.classList.a
     <p class="legal small">© <span data-year>2026</span> Speedi Delivery LLC</p>
   </div>
 </footer>
-<script src="/script.js"></script>
+<script src="/script.js?v=20261229"></script>
 </body>
 </html>

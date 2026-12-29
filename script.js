@@ -163,7 +163,11 @@ function closeMenu(target) {
 if (burger) {
   burger.addEventListener("click", () => setMenu(!links.classList.contains("open")));
   links.addEventListener("click", (e) => e.target.closest("a") && setMenu(false));
-  addEventListener("keydown", (e) => e.key === "Escape" && setMenu(false));
+  addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || !links.classList.contains("open")) return;
+    setMenu(false);
+    burger.focus();
+  });
 }
 
 /* ---------- Changing pages ----------
@@ -236,7 +240,11 @@ document.addEventListener("click", (e) => {
     const root = document.documentElement, spot = to.hash && document.getElementById(to.hash.slice(1));
     root.style.scrollBehavior = "auto";
     if (to.hash !== location.hash) history.pushState(null, "", to.hash || to.pathname);
-    spot ? spot.scrollIntoView() : scrollTo(0, 0);
+    if (spot) {
+      spot.scrollIntoView();
+      spot.tabIndex = -1; // the keyboard and screen readers continue from here
+      spot.focus({ preventScroll: true });
+    } else scrollTo(0, 0);
     root.style.scrollBehavior = "";
   }, true);
 });
@@ -699,7 +707,10 @@ if (dataEl) {
       put(id, more ? 1 : -1);
       (screen.querySelector(`[data-${more ? "more" : "less"}="${id}"]`) || screen.querySelector("button"))?.focus({ preventScroll: true });
     } else if ("checkout" in b.dataset) checkout();
-    else if ("fill" in b.dataset) toggleNight("movie");
+    else if ("fill" in b.dataset) {
+      toggleNight("movie");
+      screen.querySelector("button")?.focus({ preventScroll: true });
+    }
     else if ("all" in b.dataset) {
       whole = !whole;
       drawPhone();
@@ -708,6 +719,7 @@ if (dataEl) {
     else if ("again" in b.dataset) {
       halt();
       draw();
+      screen.querySelector("button")?.focus({ preventScroll: true });
     }
   });
 
@@ -848,6 +860,8 @@ document.querySelectorAll("form.form").forEach((form) => {
         body: data,
       });
       if (!res.ok) throw new Error(res.status);
+      const out = await res.json().catch(() => ({}));
+      if (String(out.success) === "false") throw new Error(out.message); // FormSubmit can refuse with a 200
       form.querySelectorAll("input, textarea, select").forEach((f) => (f.disabled = true));
       btn.textContent = "Sent";
       note.textContent = note.dataset.sent;
