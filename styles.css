@@ -391,7 +391,6 @@ details[open]>summary::after{content:'\2212'}
 .page h1{font-size:clamp(3.4rem,10.5vw,8.6rem);line-height:.84}
 .page .lead{font-weight:500}
 .page .meta{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;margin-top:1.2rem;font-weight:600;align-items:center}
-.page .meta button{font:inherit;background:none;border:0;padding:.35rem 0;color:inherit;text-decoration:underline;text-underline-offset:.18em;cursor:pointer}
 .readway{position:sticky;top:71px;z-index:20;height:44px;background:var(--amber);border-bottom:7px solid var(--asphalt);pointer-events:none}
 .readway .rider{position:absolute;bottom:-8px;left:0;width:52px;will-change:transform}
 .doc{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,44rem);gap:clamp(2rem,6vw,6rem);padding-block:clamp(2rem,4vw,3.4rem) clamp(4rem,8vw,7rem)}
@@ -469,7 +468,7 @@ details[open]>summary::after{content:'\2212'}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 @media print{
-  .nav,.road,.footer,.readway,.toc,.meta button,.skip{display:none!important}
+  .nav,.road,.footer,.readway,.toc,.skip{display:none!important}
   .page,.page .wrap{background:none;padding:0 0 1rem}
   .page h1{font-size:2.4rem}
   .doc{display:block;padding:0}

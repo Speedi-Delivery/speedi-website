@@ -838,7 +838,6 @@ document.querySelectorAll(".readway").forEach((readway) => {
   fit();
   toc.addEventListener("click", (e) => e.target.closest("a") && !wide.matches && (toc.open = false));
 });
-document.querySelectorAll(".print").forEach((b) => b.addEventListener("click", () => print()));
 
 /* ---------- Forms (sent to our inbox by FormSubmit) ---------- */
 document.querySelectorAll("form.form").forEach((form) => {
