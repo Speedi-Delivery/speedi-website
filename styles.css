@@ -33,6 +33,8 @@ ul{list-style:none;padding:0}
 .skip:focus{left:0}
 .wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
 .band{padding-block:clamp(3.4rem,min(8.5vw,12vh),7rem)}
+/* a jump lands with the section tucked right under the menu bar, no strip of the one before */
+.band{scroll-margin-top:-18px}
 .night{background:var(--ink);color:var(--white)}
 .lead{font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.45;max-width:36rem;margin-top:1.35rem;text-wrap:pretty}
 .night .lead{color:#C9C9CD}
