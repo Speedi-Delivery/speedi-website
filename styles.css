@@ -78,7 +78,7 @@ ul{list-style:none;padding:0}
 .sheet.stay{z-index:39}
 .sweeper{position:fixed;left:0;bottom:calc(var(--lane) - 17px);width:clamp(118px,15vw,200px);z-index:46;pointer-events:none;will-change:transform}
 .sweeper svg{width:100%;height:auto;overflow:visible}
-.arriving::before{animation:uncover .42s cubic-bezier(.16,.7,.36,1) .04s both}
+.arriving::before{animation:uncover .28s cubic-bezier(.16,.7,.36,1) both}
 @keyframes uncover{from{transform:skewX(-9deg)}to{transform:translateX(100%) skewX(-9deg);visibility:hidden}}
 @media(max-width:640px){:root{--lane:calc(80px + env(safe-area-inset-bottom))}}
 @media print{.sheet,.sweeper,.arriving::before{display:none}}

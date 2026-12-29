@@ -137,7 +137,7 @@ function passBy(x, y) {
   el.className = "sent";
   document.body.append(makeRider(el));
   const w = el.offsetWidth, x0 = x - w / 2, y0 = y - w * 0.55, end = innerWidth + 40;
-  const run = Math.max(700, (end - x0) * 1.55), t0 = performance.now();
+  const run = Math.max(450, (end - x0) * 0.9), t0 = performance.now();
   ride((now) => {
     const p = clamp((now - t0) / run, 0, 1), d = p * p * (end - x0);
     const wheelie = p < 0.3 ? Math.sin((p / 0.3) * Math.PI) * -16 : 0;
@@ -202,7 +202,7 @@ function sweep(done, stay) {
     const t0 = performance.now();
     ride((t) => {
       if (now !== me) return false;
-      const p = clamp((t - t0) / 420, 0, 1);
+      const p = clamp((t - t0) / 280, 0, 1);
       slide(full * (1 - (1 - p) ** 2.2));
       if (p === 1) return me.clear(), false;
     });
@@ -211,7 +211,7 @@ function sweep(done, stay) {
   slide(-full);
   ride((t) => {
     if (now !== me) return false;
-    const p = clamp((t - t0) / 400, 0, 1), d = p ** 1.5 * full;
+    const p = clamp((t - t0) / 260, 0, 1), d = p ** 1.5 * full;
     slide(d - full);
     bike.style.transform = `translateX(${d - pad - H * 0.08 - w * (0.5 - p * 0.75)}px)`;
     bike.roll((d * 240) / w);
@@ -345,12 +345,15 @@ if (dataEl) {
   function drive() {
     if (moving) return;
     moving = true;
-    ride(() => {
+    let was = 0;
+    ride((now) => {
       const W = car.offsetWidth;
       if (!W) return (moving = false);
       const small = (innerWidth <= 640 ? 50 : 62) / W;
       const up = scrollY < 120 ? 1 : 0;
-      const jump = calm.matches ? 1 : 0.14;
+      // same speed on every screen, whether it draws 30, 60 or 120 times a second
+      const jump = calm.matches ? 1 : 1 - Math.exp(-(was ? Math.min(now - was, 50) : 16.7) / 75);
+      was = now;
       top += (up - top) * jump;
       s = small + (1 - small) * top;
       const a = shop.getBoundingClientRect(), b = dorm.getBoundingClientRect(), m = mini.getBoundingClientRect();
@@ -532,7 +535,7 @@ if (dataEl) {
     el.className = "bike";
     sky.after(makeRider(el));
     const w = el.offsetWidth, y0 = py - w * 0.52, x0 = -w - 10, stop = px - w * 0.42, end = r.width + 30;
-    const inT = clamp((stop - x0) * 0.85, 420, 900), outT = clamp((end - stop) * 1.25, 520, 1300), t0 = performance.now();
+    const inT = clamp((stop - x0) * 0.48, 260, 480), outT = clamp((end - stop) * 0.75, 320, 700), t0 = performance.now();
     let dropped = false;
     ride((now) => {
       const t = now - t0;
@@ -546,7 +549,7 @@ if (dataEl) {
           dropped = true;
           if (id) dropAt(pct, py, id, first);
         }
-        const p = clamp((t - inT - 90) / outT, 0, 1);
+        const p = clamp((t - inT - 50) / outT, 0, 1);
         at = stop + (end - stop) * p * p;
         tilt = p < 0.35 ? Math.sin((p / 0.35) * Math.PI) * -15 : 0;
         if (p === 1) return bikes--, el.remove(), false;
@@ -600,7 +603,7 @@ if (dataEl) {
         { transform: `translate(${(a.left + ex) / 2}px, ${Math.min(a.top, ey) - 60}px) scale(.8)`, offset: 0.45 },
         { transform: `translate(${ex}px, ${ey}px) scale(.18)` },
       ],
-      { duration: 450, easing: "ease-in" }
+      { duration: 320, easing: "ease-in" }
     ).onfinish = () => f.remove();
   }
   document.querySelectorAll("[data-night]").forEach((b) => b.addEventListener("click", () => toggleNight(b.dataset.night)));
@@ -801,7 +804,7 @@ if (dataEl) {
     draw();
     const open = () => scrollY < 80 && !drops.length && !bag.size && preset(0, true);
     if (calm.matches) open();
-    else document.fonts.ready.then(() => setTimeout(open, 700));
+    else document.fonts.ready.then(() => setTimeout(open, 350));
   }
 }
 
