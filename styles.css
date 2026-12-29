@@ -147,7 +147,8 @@ html:has(.home){scroll-padding-bottom:110px}
 .road .tally{flex:1 1 8.1rem}
 .road .plain-btn{min-height:46px;padding:.4rem .5rem;white-space:nowrap;color:var(--white)}
 @media(max-width:640px){.road .plain-btn span{display:none}}
-@media(max-width:400px){.road .wrap{column-gap:.3rem}.road .tally{flex-basis:7.4rem}.road .tally b{font-size:.96875rem;letter-spacing:-.01em}.road .tally span{font-size:.8125rem;letter-spacing:-.01em}.road .btn.yellow{padding-inline:.75rem;font-size:1rem}.road .plain-btn{padding-inline:.3rem;font-size:.9375rem}}
+@media(max-width:440px){.road .wrap{column-gap:.3rem}.road .tally{flex-basis:7.4rem}.road .tally b{font-size:.96875rem;letter-spacing:-.01em}.road .tally span{font-size:.8125rem;letter-spacing:-.01em}.road .btn.yellow{padding-inline:.75rem;font-size:1rem}.road .plain-btn{padding-inline:.3rem;font-size:.9375rem}}
+@media(max-width:350px){.road .wrap{column-gap:.2rem}.road .tally{flex-basis:5.5rem}.road .tally b{font-size:.875rem}.road .tally span{font-size:.75rem}.road .btn.yellow{padding-inline:.6rem;font-size:.9375rem}}
 .road .btn{min-height:46px;padding:.4rem 1.2rem;white-space:nowrap}
 .mini{position:absolute;right:10px;bottom:calc(100% + 7px);height:44px;opacity:0;transition:opacity .25s;pointer-events:none}
 .mini svg{position:static;height:100%;width:auto}

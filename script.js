@@ -138,6 +138,7 @@ function passBy(x, y) {
   document.body.append(makeRider(el));
   const w = el.offsetWidth, x0 = x - w / 2, y0 = y - w * 0.55, end = innerWidth + 40;
   const run = Math.max(700, (end - x0) * 1.55), t0 = performance.now();
+  el.style.transform = `translate(${x0}px, ${y0}px)`;
   ride((now) => {
     const p = clamp((now - t0) / run, 0, 1), d = p * p * (end - x0);
     const wheelie = p < 0.3 ? Math.sin((p / 0.3) * Math.PI) * -16 : 0;
@@ -490,7 +491,7 @@ if (dataEl) {
     const t = heroEl.querySelector(".pitch").getBoundingClientRect(), t0y = t.top - r.top, t1y = t.bottom - r.top;
     if (px + r.left > t.left - half && px + r.left < t.right + half && py > t0y - tall && py < t1y + tall) {
       const over = t0y - tall, under = t1y + tall;
-      py = innerWidth >= 1160 || py - over > under - py ? Math.min(under, low) : Math.max(over, tall);
+      py = under <= low ? under : Math.max(over, tall); // below the words, so a bike never has to squeeze in at the top
     }
     return [px, py];
   }
@@ -499,14 +500,15 @@ if (dataEl) {
     const r = sky.getBoundingClientRect(), h = heroEl.querySelector("h1").getBoundingClientRect();
     if (!smallFirst()) return openSpot(0);
     // on phones and narrow windows the first can sits in the gap beside the slogan's short line
-    const tall = innerWidth <= 640 && innerHeight >= 720;
+    const tall = getComputedStyle(heroEl.querySelector(".tall")).display !== "none"; // the slogan is on three lines
     return clearSpot(r.width * (tall ? 0.7 : 0.78), h.top - r.top + h.height * (tall ? 0.49 : 0.17), true);
   }
   function openSpot(i) {
     const r = sky.getBoundingClientRect(), phone = innerWidth <= 640;
     const top = heroEl.querySelector(".pitch").getBoundingClientRect().bottom - r.top, room = r.height - top;
     const [px, py] = (phone ? PRESETS_PHONE : PRESETS)[i % 6], lap = Math.floor(i / 6) % 2;
-    return clearSpot((r.width * (px + lap * 7)) / 100, top + room * (py - lap * 0.14));
+    const half = phone ? 54 : 82, words = phone ? top : heroEl.querySelector("h1").getBoundingClientRect().bottom - r.top;
+    return clearSpot((r.width * (px + lap * 7)) / 100, Math.max(top + room * (py - lap * 0.14), words + half));
   }
   // The window changed size: every item finds its place again
   function settle(b) {
@@ -517,7 +519,13 @@ if (dataEl) {
     b.style.left = (x / r.width) * 100 + "%";
     b.style.top = y + "px";
   }
-  addEventListener("resize", () => drops.forEach(settle));
+  // iPhones also say "resize" when the address bar shrinks. The street stays the same size then, so nothing moves.
+  let street = sky.offsetWidth + "x" + sky.offsetHeight;
+  addEventListener("resize", () => {
+    const now = sky.offsetWidth + "x" + sky.offsetHeight;
+    if (now !== street) drops.forEach(settle);
+    street = now;
+  });
   bring = (cx, cy, first) => {
     const r = sky.getBoundingClientRect();
     const [px, py] = first ? firstSpot() : clearSpot(cx - r.left, cy - r.top);
@@ -531,9 +539,11 @@ if (dataEl) {
     const el = document.createElement("div");
     el.className = "bike";
     sky.after(makeRider(el));
-    const w = el.offsetWidth, y0 = py - w * 0.52, x0 = -w - 10, stop = px - w * 0.42, end = r.width + 30;
+    const w = el.offsetWidth, menu = Math.max(document.querySelector(".nav").getBoundingClientRect().bottom - r.top, 0);
+    const y0 = Math.max(py - w * 0.52, menu + 16), x0 = -w - 10, stop = px - w * 0.42, end = r.width + 30;
     const inT = clamp((stop - x0) * 0.85, 420, 900), outT = clamp((end - stop) * 1.25, 520, 1300), t0 = performance.now();
     let dropped = false;
+    el.style.transform = `translate(${x0}px, ${y0}px)`; // waits off screen, not in the corner
     ride((now) => {
       const t = now - t0;
       let at, tilt = 0;
