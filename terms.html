@@ -1,27 +1,386 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Terms of Service — Speedi</title><meta name="description" content="Terms for using the Speedi website, customer app, and driver app.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use — Speedi</title>
+<meta name="description" content="The terms for using the Speedi website, the Speedi app, and the Speedi Drivers app.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#F5AE38">
+<link rel="stylesheet" href="/styles.css">
+<script>/* A bike swept the last page away, so this one opens from behind it. See script.js */
+try{if(Date.now()-sessionStorage.sweep<8000)document.documentElement.classList.add("arriving");sessionStorage.removeItem("sweep")}catch{}</script>
 </head>
 <body>
-<nav class="nav"><a href="index.html" class="nav-logo"><img src="logo.jpg" alt="Speedi logo"><span>SPEEDI</span></a><div class="nav-links"><a href="index.html#how">How it works</a><a href="index.html#products">Shop</a><a href="work.html" class="nav-work">Work here</a><a href="support.html">Help</a></div><button class="nav-burger" aria-label="Menu">☰</button></nav>
-<header class="page-hero"><div class="page-hero-inner"><p class="eyebrow">Speedi website &amp; apps</p><h1>Terms of <span class="hl">Service.</span></h1><p>The rules for using the Speedi website, customer app, and driver app.</p></div></header>
-<main class="policy-page">
-  <p class="policy-meta">Effective date: September 23, 2026</p>
-  <div class="policy-callout">These Terms apply to the Speedi website, customer app, and driver app. Checkout screens, delivery notices, and other in-app disclosures may contain additional terms for a specific service.</div>
-  <h2>Acceptance and accounts</h2><p>By accessing or using Speedi, you agree to these Terms and the <a href="privacy.html">Privacy Policy</a>. If you do not agree, do not use Speedi. You are responsible for providing accurate account information, keeping your credentials and device secure, and promptly reporting suspected unauthorized account activity.</p>
-  <h2>Speedi services</h2><p>Speedi provides delivery-related services in and around the UNC Chapel Hill area. Product availability, delivery areas, prices, fees, operating hours, and estimated delivery times may change and are not guaranteed. We may accept, decline, cancel, suspend, or limit an order or account when reasonably necessary for safety, legality, fraud prevention, operations, or these Terms.</p>
-  <h2>Orders, payments, cancellations, and refunds</h2><p>When you submit an order, you authorize Speedi and its payment processor to charge the payment method for the amounts shown before submission, including applicable taxes, fees, tips, and approved adjustments. Orders may not be changed or cancelled once preparation or delivery has begun. Refunds, substitutions, partial credits, and cancellation outcomes depend on the order's status, the circumstances, applicable law, and the information shown at checkout. See <a href="support.html">Support &amp; refunds</a> for how to request help.</p>
-  <h2>Age-restricted items</h2><p>Where a 21+ item is available, the person accepting it must be present, at least 21 years old, and able to present valid government-issued photo ID when requested. Speedi may refuse or cancel delivery when age or identity cannot be verified, the recipient is not eligible, or delivery would violate law or safety requirements. No age-restricted item will be left unattended.</p>
-  <h2>Driver app and delivery information</h2><p>Driver-app access is limited to authorized users. Drivers may use customer and order information only to fulfill the assigned delivery and must protect it from unauthorized access or disclosure. Delivery and ID-verification photos may be captured only through the approved workflow and only when required by the order or applicable law. Drivers may not misuse customer contact details, delivery addresses, or payment information.</p>
-  <h2>Acceptable use</h2><p>You may use Speedi only for lawful, personal, and legitimate business purposes. You may not interfere with Speedi, attempt unauthorized access, upload malicious code, impersonate another person, misuse another person's account or order information, submit fraudulent orders or claims, or use the services for unlawful, abusive, deceptive, or spam activity.</p>
-  <h2>Third-party services and content</h2><p>Speedi may link to or integrate third-party services such as app stores, payment processors, maps, text messaging, and social media. Their own terms and privacy policies apply. We may update, remove, or correct Speedi content without notice.</p>
-  <h2>Intellectual property</h2><p>The Speedi name, logo, website design, text, app content, and other materials are owned by Speedi or used with permission. Do not copy, reproduce, modify, or use them commercially without prior written permission, except as allowed by law.</p>
-  <h2>Disclaimers and liability</h2><p>To the fullest extent permitted by law, Speedi is provided “as is” and “as available.” We do not promise that the services will always be available, error-free, secure, or fit for a particular purpose. To the fullest extent permitted by law, Speedi is not liable for indirect, incidental, special, consequential, or punitive damages arising from use of the services.</p>
-  <h2>Changes and contact</h2><p>We may revise these Terms by posting an updated version with a new effective date. Questions can be sent to Speedi Delivery LLC at <a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a> or 140 W Franklin St, Unit 160, Chapel Hill, NC 27514.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Speedi home"><svg class="mark" viewBox="43 12 109 119" aria-hidden="true"><path d="M55.38 122.5H55.38L120.09 84.21L100.83 78.91L135.83 49.5H135.83L141.49 44.74L149.86 128.5H45.24ZM51.94 120.76 51.93 120.9 51.63 120.76 45.38 126.01 53.64 43.5H138.26L128.12 49.5H128.12L73.89 81.58L92.48 86.69ZM136.65 56.65 113.43 76.16 135.31 82.18 67.17 122.5H143.24ZM116.33 49.5H59.06L52.79 112.2L79.87 89.45L58.67 83.62ZM78.5 37.5V33Q78.5 25.13 84.06 19.56Q89.63 14 97.5 14Q105.37 14 110.94 19.56Q116.5 25.13 116.5 33V37.5H110.5V33Q110.5 27.62 106.69 23.81Q102.88 20 97.5 20Q92.12 20 88.31 23.81Q84.5 27.62 84.5 33V37.5Z"/></svg><svg class="word" viewBox="47 145 101 34.5" aria-hidden="true"><path d="M47.32 170.9V169.02H52.21V171.28Q52.21 174.48 54.9 174.48Q56.22 174.48 56.9 173.71Q57.58 172.93 57.58 171.19Q57.58 169.12 56.64 167.54Q55.7 165.96 53.15 163.75Q49.95 160.92 48.68 158.64Q47.41 156.36 47.41 153.48Q47.41 149.58 49.39 147.43Q51.37 145.29 55.13 145.29Q58.85 145.29 60.76 147.43Q62.67 149.58 62.67 153.58V154.94H57.77V153.25Q57.77 151.55 57.11 150.78Q56.45 150 55.18 150Q52.59 150 52.59 153.15Q52.59 154.94 53.56 156.5Q54.52 158.05 57.06 160.26Q60.31 163.09 61.54 165.4Q62.76 167.7 62.76 170.81Q62.76 174.86 60.76 177.03Q58.76 179.19 54.94 179.19Q51.18 179.19 49.25 177.05Q47.32 174.91 47.32 170.9ZM66.9 145.76H74.53Q78.39 145.76 80.32 147.83Q82.25 149.91 82.25 153.91V157.16Q82.25 161.16 80.32 163.23Q78.39 165.3 74.53 165.3H72.08V178.72H66.9ZM74.53 160.59Q75.8 160.59 76.44 159.89Q77.07 159.18 77.07 157.49V153.58Q77.07 151.88 76.44 151.18Q75.8 150.47 74.53 150.47H72.08V160.59ZM86.25 145.76H100.38V150.47H91.43V159.18H98.54V163.89H91.43V174.01H100.38V178.72H86.25ZM104.52 145.76H118.64V150.47H109.7V159.18H116.81V163.89H109.7V174.01H118.64V178.72H104.52ZM122.79 145.76H130.7Q134.56 145.76 136.49 147.83Q138.42 149.91 138.42 153.91V170.57Q138.42 174.58 136.49 176.65Q134.56 178.72 130.7 178.72H122.79ZM130.6 174.01Q131.87 174.01 132.56 173.26Q133.24 172.51 133.24 170.81V153.67Q133.24 151.98 132.56 151.22Q131.87 150.47 130.6 150.47H127.97V174.01ZM142.61 145.76H147.79V178.72H142.61Z"/></svg></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="/#products">Shop</a>
+      <a href="/#prices">Prices</a>
+      <a href="/#app">Speedi 2.0</a>
+      <a href="/support.html">Support</a>
+      <a href="/work.html">Work here</a>
+      <a class="btn" href="/app/" data-app>Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="page"><div class="wrap">
+  <h1>Terms of Use</h1>
+  <p class="meta"><span>Effective date: January 1, 2027</span><a href="/privacy.html">Privacy Policy</a><button type="button" class="print">Print or save as PDF</button></p>
+</div></div>
+<div class="readway" aria-hidden="true"><div class="rider loaded"></div></div>
+<div class="wrap doc has-road">
+  <details class="toc" open>
+    <summary>Jump to a section</summary>
+    <nav aria-label="Sections">
+        <a href="#section-1"><span class="num">1</span><span>Agreement</span></a>
+        <a href="#section-2"><span class="num">2</span><span>Who can use Speedi</span></a>
+        <a href="#section-3"><span class="num">3</span><span>Your account</span></a>
+        <a href="#section-4"><span class="num">4</span><span>Orders</span></a>
+        <a href="#section-5"><span class="num">5</span><span>Prices, fees, and payment</span></a>
+        <a href="#section-6"><span class="num">6</span><span>Tips</span></a>
+        <a href="#section-7"><span class="num">7</span><span>Delivery</span></a>
+        <a href="#section-8"><span class="num">8</span><span>Cancellations</span></a>
+        <a href="#section-9"><span class="num">9</span><span>Refunds and problems with an order</span></a>
+        <a href="#section-10"><span class="num">10</span><span>Speedi+ membership</span></a>
+        <a href="#section-11"><span class="num">11</span><span>Speedi Points</span></a>
+        <a href="#section-12"><span class="num">12</span><span>Promos and free delivery</span></a>
+        <a href="#section-13"><span class="num">13</span><span>Referrals</span></a>
+        <a href="#section-14"><span class="num">14</span><span>Speedi Cash</span></a>
+        <a href="#section-15"><span class="num">15</span><span>Group carts</span></a>
+        <a href="#section-16"><span class="num">16</span><span>Gifts and bulk orders</span></a>
+        <a href="#section-17"><span class="num">17</span><span>Age-restricted items (21+)</span></a>
+        <a href="#section-18"><span class="num">18</span><span>Product information</span></a>
+        <a href="#section-19"><span class="num">19</span><span>Health products and emergencies</span></a>
+        <a href="#section-20"><span class="num">20</span><span>Acceptable use</span></a>
+        <a href="#section-21"><span class="num">21</span><span>Your content and feedback</span></a>
+        <a href="#section-22"><span class="num">22</span><span>Our content and brand</span></a>
+        <a href="#section-23"><span class="num">23</span><span>Messages and electronic notices</span></a>
+        <a href="#section-24"><span class="num">24</span><span>Other companies’ services</span></a>
+        <a href="#section-25"><span class="num">25</span><span>Speedi Drivers app</span></a>
+        <a href="#section-26"><span class="num">26</span><span>Suspension and ending your account</span></a>
+        <a href="#section-27"><span class="num">27</span><span>Disclaimers</span></a>
+        <a href="#section-28"><span class="num">28</span><span>Limits on liability</span></a>
+        <a href="#section-29"><span class="num">29</span><span>Your responsibility to us</span></a>
+        <a href="#section-30"><span class="num">30</span><span>Disputes and arbitration</span></a>
+        <a href="#section-31"><span class="num">31</span><span>Governing law and courts</span></a>
+        <a href="#section-32"><span class="num">32</span><span>Changes to these Terms</span></a>
+        <a href="#section-33"><span class="num">33</span><span>App stores</span></a>
+        <a href="#section-34"><span class="num">34</span><span>General terms</span></a>
+        <a href="#section-35"><span class="num">35</span><span>Contact</span></a>
+    </nav>
+  </details>
+  <div class="text">
+<section id="section-1">
+  <h2><span class="num">1.</span> Agreement</h2>
+  <p class="clause" id="section-1-1"><span class="num">1.1</span> <span>These Terms of Use (“Terms”) are a contract between you and Speedi Delivery LLC (“Speedi,” “we,” “us”). They cover the speedi.delivery website, the Speedi customer app, the Speedi Drivers app, our other apps and features that link to these Terms, and the products and delivery we provide (together, the “Services”). “Rider” means anyone who delivers orders for us.</span></p>
+  <p class="clause" id="section-1-2"><span class="num">1.2</span> <span>You accept these Terms when you tap or click to agree, create an account, place an order, or use the Services. If you do not agree, do not use the Services.</span></p>
+  <p class="clause" id="section-1-3"><span class="num">1.3</span> <span>Some features have extra terms, such as checkout disclosures, promo rules, membership offers, and rider agreements. Those extra terms are part of this agreement. If they conflict with these Terms, the extra terms control for that feature. <a href="#section-30">Section 30</a> still controls disputes unless the extra terms expressly replace it.</span></p>
+  <p class="clause" id="section-1-4"><span class="num">1.4</span> <span>Our <a href="/privacy.html">Privacy Policy</a> explains how we handle personal information.</span></p>
+</section>
+<section id="section-2">
+  <h2><span class="num">2.</span> Who can use Speedi</h2>
+  <p class="clause" id="section-2-1"><span class="num">2.1</span> <span>You must be at least 18, or have permission from a parent or legal guardian who has read and accepted these Terms for you. A parent or guardian who allows a minor to use the Services is responsible for the minor’s use, orders, and charges. No one under 13 may use the Services.</span></p>
+  <p class="clause" id="section-2-2"><span class="num">2.2</span> <span>You must be at least 21 to order or accept 21+ items. See <a href="#section-17">Section 17</a>.</span></p>
+  <p class="clause" id="section-2-3"><span class="num">2.3</span> <span>If you order for a business, club, or other group, you confirm that you have authority to accept these Terms for it.</span></p>
+  <p class="clause" id="section-2-4"><span class="num">2.4</span> <span>You may not use the Services if the law bars you from doing so or if we have removed you before.</span></p>
+</section>
+<section id="section-3">
+  <h2><span class="num">3.</span> Your account</h2>
+  <p class="clause" id="section-3-1"><span class="num">3.1</span> <span>You sign in with your phone number and a code we text you. Give us accurate information and keep it current. We may ask you to verify your payment method, age, or identity.</span></p>
+  <p class="clause" id="section-3-2"><span class="num">3.2</span> <span>You may have only one account. One account may work across several Speedi apps. You may not share, sell, or transfer it. We may merge or close duplicate accounts.</span></p>
+  <p class="clause" id="section-3-3"><span class="num">3.3</span> <span>Keep your phone and sign-in codes secure, and do not share a code with anyone. You are responsible for activity under your account, except where the law says otherwise. Email <a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a> right away if you think someone has used it without permission.</span></p>
+</section>
+<section id="section-4">
+  <h2><span class="num">4.</span> Orders</h2>
+  <p class="clause" id="section-4-1"><span class="num">4.1</span> <span>You place an order when you pay for it in the app. We accept it when the app confirms it. After that, you can cancel only as described in <a href="#section-8">Section 8</a>.</span></p>
+  <p class="clause" id="section-4-2"><span class="num">4.2</span> <span>We may refuse, limit, or cancel all or part of any order for any lawful reason. Examples are stock, capacity, weather, safety, suspected fraud, eligibility, delivery area, and pricing mistakes.</span></p>
+  <p class="clause" id="section-4-3"><span class="num">4.3</span> <span>Product availability in the app may not match our shelves. If an item is out of stock, we may contact you, substitute an item if you allowed substitutions, or remove the item and refund what you paid for it.</span></p>
+  <p class="clause" id="section-4-4"><span class="num">4.4</span> <span>We may set quantity limits. You may not resell products you buy from us without our written permission.</span></p>
+  <p class="clause" id="section-4-5"><span class="num">4.5</span> <span>Our products, hours, delivery areas, and features can change at any time. Current hours are shown in the app.</span></p>
+  <p class="clause" id="section-4-6"><span class="num">4.6</span> <span>Check your items, address, and phone number before you pay. You are responsible for mistakes in the information you give us.</span></p>
+</section>
+<section id="section-5">
+  <h2><span class="num">5.</span> Prices, fees, and payment</h2>
+  <p class="clause" id="section-5-1"><span class="num">5.1</span> <span>Item prices, taxes, delivery fees, and any other fees are shown in the app before you pay. They can change at any time before you place an order. Fees can differ from order to order.</span></p>
+  <p class="clause" id="section-5-2"><span class="num">5.2</span> <span>If an amount in these Terms is different from the amount the app shows you before you pay or sign up, the amount in the app applies.</span></p>
+  <p class="clause" id="section-5-3"><span class="num">5.3</span> <span>We charge your card when you place the order. You authorize us and our payment processor to charge your payment method for the total, for changes you approve or these Terms allow, and for other amounts you owe us.</span></p>
+  <p class="clause" id="section-5-4"><span class="num">5.4</span> <span>Sometimes a payment takes a few minutes to confirm. Do not pay again while you wait. If you are charged twice for the same order, we will refund the duplicate payment.</span></p>
+  <p class="clause" id="section-5-5"><span class="num">5.5</span> <span>If a payment fails or is reversed, we may retry it, charge another payment method you have saved and authorized, hold or cancel the order, or suspend your account until you pay.</span></p>
+  <p class="clause" id="section-5-6"><span class="num">5.6</span> <span>If a price, fee, discount, or description is wrong because of a mistake, we may correct it. We may also cancel the affected order, even after we confirm it, and refund what you paid.</span></p>
+</section>
+<section id="section-6">
+  <h2><span class="num">6.</span> Tips</h2>
+  <p class="clause" id="section-6-1"><span class="num">6.1</span> <span>100% of your tip goes to the rider. Delivery fees and other fees are not tips.</span></p>
+  <p class="clause" id="section-6-2"><span class="num">6.2</span> <span>A 20% tip is selected for you at checkout. You can change it before you pay.</span></p>
+  <p class="clause" id="section-6-3"><span class="num">6.3</span> <span>A tip is final once the order is delivered, unless we agree or the law requires otherwise.</span></p>
+</section>
+<section id="section-7">
+  <h2><span class="num">7.</span> Delivery</h2>
+  <p class="clause" id="section-7-1"><span class="num">7.1</span> <span>Delivery times shown in the Services or our advertising, including averages, countdowns, and slogans, are estimates or goals. They are not a guarantee of when your order will arrive. A late delivery does not by itself entitle you to a refund or credit.</span></p>
+  <p class="clause" id="section-7-2"><span class="num">7.2</span> <span>You must provide safe and lawful access to the delivery location, answer your phone, and follow building and campus rules. We may use our own riders, contractors, or other delivery companies.</span></p>
+  <p class="clause" id="section-7-3"><span class="num">7.3</span> <span>If a rider cannot complete the delivery because of a wrong address, no response, no access, or unsafe conditions, the rider will wait a reasonable time, usually 5 minutes. After that, the rider may leave the order at or near the address, except for 21+ items, or return it. We may keep the delivery fee, other fees, and the price of items we cannot resell. The tip still goes to the rider.</span></p>
+  <p class="clause" id="section-7-4"><span class="num">7.4</span> <span>If you ask us to leave an order, or we leave it under <a href="#section-7-3">Section 7.3</a>, you accept the risk of theft, loss, weather, and temperature after we leave it.</span></p>
+  <p class="clause" id="section-7-5"><span class="num">7.5</span> <span>Ownership and risk of loss pass to you when we deliver the order to you, to someone at the address, or to the place you chose. Riders take delivery photos as proof. Our delivery records, such as a photo, location data, or a handoff confirmation, are evidence of delivery unless you show otherwise.</span></p>
+  <p class="clause" id="section-7-6"><span class="num">7.6</span> <span>Treat riders with respect. A rider may leave and end a delivery if the rider feels unsafe.</span></p>
+</section>
+<section id="section-8">
+  <h2><span class="num">8.</span> Cancellations</h2>
+  <p class="clause" id="section-8-1"><span class="num">8.1</span> <span><strong>How to cancel.</strong> Ask to cancel from the order screen in the app. We will accept or decline the request. You can make one request per order.</span></p>
+  <p class="clause" id="section-8-2"><span class="num">8.2</span> <span><strong>When it is free.</strong> There is no restocking fee if you ask within 30 seconds of placing the order, or at any time before a rider is assigned.</span></p>
+  <p class="clause" id="section-8-3"><span class="num">8.3</span> <span><strong>After a rider is assigned.</strong> We charge a restocking fee of 10% of the item prices before tax, with a minimum of $2.</span></p>
+  <p class="clause" id="section-8-4"><span class="num">8.4</span> <span><strong>21+ items.</strong> When a restocking fee applies, the fee on 21+ items is 50% of their price before tax.</span></p>
+  <p class="clause" id="section-8-5"><span class="num">8.5</span> <span><strong>Once your order is on the way, it cannot be cancelled.</strong></span></p>
+  <p class="clause" id="section-8-6"><span class="num">8.6</span> <span><strong>Repeat cancellations.</strong> If you cancelled 2 or more of your own orders in the last 30 days, the restocking fee applies as soon as you place an order, and there is no free period.</span></p>
+  <p class="clause" id="section-8-7"><span class="num">8.7</span> <span><strong>What you get back.</strong> If we accept your request, we refund what you paid for the order, minus any restocking fee.</span></p>
+  <p class="clause" id="section-8-8"><span class="num">8.8</span> <span><strong>If we cancel.</strong> If we cancel an order because an item is out of stock, the store is closed, or there is a problem with a rider, there is no fee and you get a full refund. This does not apply if we cancel because you violated these Terms.</span></p>
+  <p class="clause" id="section-8-9"><span class="num">8.9</span> <span><strong>What the fee is for.</strong> The restocking fee is a reasonable estimate of our costs when an order is cancelled, not a penalty.</span></p>
+</section>
+<section id="section-9">
+  <h2><span class="num">9.</span> Refunds and problems with an order</h2>
+  <p class="clause" id="section-9-1"><span class="num">9.1</span> <span><strong>Where refunds go.</strong> Money goes back the way you paid. The part you paid by card goes back to the card, and the part you paid with Speedi Cash goes back to Speedi Cash. Speedi Cash is never paid out to a card.</span></p>
+  <p class="clause" id="section-9-2"><span class="num">9.2</span> <span><strong>Fees.</strong> Any restocking fee comes out of the Speedi Cash part first.</span></p>
+  <p class="clause" id="section-9-3"><span class="num">9.3</span> <span><strong>Timing.</strong> Card refunds usually take 5 to 10 business days, depending on your bank. Speedi Cash refunds are added right away.</span></p>
+  <p class="clause" id="section-9-4"><span class="num">9.4</span> <span><strong>Missing, wrong, or damaged items.</strong> Report the problem from the order screen in the app within 24 hours of delivery. If you cannot use the app, email <a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a>. Include a photo if we ask for one, and keep the item until we respond.</span></p>
+  <p class="clause" id="section-9-5"><span class="num">9.5</span> <span><strong>What we will do.</strong> If we confirm the problem, we will choose to replace the item, redeliver it, or refund it. We may offer Speedi Cash instead if you accept it. The remedy covers the price you paid for the affected items and the tax on them, unless we decide or the law requires otherwise.</span></p>
+  <p class="clause" id="section-9-6"><span class="num">9.6</span> <span><strong>Final sales.</strong> All other sales are final unless the law requires otherwise. We do not give refunds for a change of mind, taste, a late delivery alone, mistakes in your order, or a missed delivery under <a href="#section-7-3">Section 7.3</a>. We generally cannot take back food, drinks, medicine, hygiene products, 21+ items, or opened items.</span></p>
+  <p class="clause" id="section-9-7"><span class="num">9.7</span> <span><strong>False claims.</strong> We may deny a claim, reverse a refund, or suspend an account if we reasonably believe a claim is false, abusive, or part of a pattern of misuse.</span></p>
+  <p class="clause" id="section-9-8"><span class="num">9.8</span> <span><strong>Disputes with your bank.</strong> Please contact us before you dispute a charge with your bank so we can try to fix the problem. If you dispute a valid charge and the dispute is decided in our favor, you owe us the disputed amount if we have not received it, plus the dispute fee we were charged, where the law allows. Nothing in these Terms limits your rights under federal law or your card agreement.</span></p>
+</section>
+<section id="section-10">
+  <h2><span class="num">10.</span> Speedi+ membership</h2>
+  <p class="clause" id="section-10-1"><span class="num">10.1</span> <span><strong>Price and trial.</strong> Speedi+ costs $5.99 a month, plus any tax, after a 7-day free trial. Each customer gets one free trial, ever. The trial becomes a paid membership when it ends unless you cancel first.</span></p>
+  <p class="clause" id="section-10-2"><span class="num">10.2</span> <span><strong>AUTOMATIC RENEWAL. SPEEDI+ RENEWS AUTOMATICALLY EACH MONTH, AND WE CHARGE YOUR PAYMENT METHOD EACH MONTH, UNTIL YOU CANCEL.</strong></span></p>
+  <p class="clause" id="section-10-3"><span class="num">10.3</span> <span><strong>HOW TO CANCEL. YOU CAN CANCEL AT ANY TIME IN THE APP. CANCEL BEFORE YOUR RENEWAL DATE TO AVOID THE NEXT CHARGE.</strong> Speedi+ stays active until the end of the period you already paid for. We do not refund part of a month unless the law requires it.</span></p>
+  <p class="clause" id="section-10-4"><span class="num">10.4</span> <span><strong>Perks.</strong> Speedi+ includes free delivery with no minimum, priority packing, member prices, and free delivery on group carts you host. Perks may change.</span></p>
+  <p class="clause" id="section-10-5"><span class="num">10.5</span> <span><strong>Billing.</strong> Speedi+ is billed by Stripe, not by Apple.</span></p>
+  <p class="clause" id="section-10-6"><span class="num">10.6</span> <span><strong>Other rules.</strong> Speedi+ is for one person’s own orders and the group carts they host. We will tell you about a price increase before it applies to you. Membership months continue while we are closed for breaks or other reasons unless we say otherwise.</span></p>
+</section>
+<section id="section-11">
+  <h2><span class="num">11.</span> Speedi Points</h2>
+  <p class="clause" id="section-11-1"><span class="num">11.1</span> <span>You earn points on items that are delivered to you. 21+ items, fees, tax, and tips do not earn points. The app shows how many points you earn.</span></p>
+  <p class="clause" id="section-11-2"><span class="num">11.2</span> <span>When you reach 300 points, they automatically become one free delivery on an order of $10 or more.</span></p>
+  <p class="clause" id="section-11-3"><span class="num">11.3</span> <span>Points do not expire. They have no cash value and cannot be sold or transferred. You lose them if your account is closed.</span></p>
+  <p class="clause" id="section-11-4"><span class="num">11.4</span> <span>We may change how points are earned, but we will not take away points you already earned. Fraud or abuse can void points.</span></p>
+</section>
+<section id="section-12">
+  <h2><span class="num">12.</span> Promos and free delivery</h2>
+  <p class="clause" id="section-12-1"><span class="num">12.1</span> <span>You can use one promo per order. The app applies the best one automatically, and you can pick a different one.</span></p>
+  <p class="clause" id="section-12-2"><span class="num">12.2</span> <span>New customers get free delivery on their first order of $10 or more. This is limited to one per person, phone number, and device.</span></p>
+  <p class="clause" id="section-12-3"><span class="num">12.3</span> <span>When the app offers it, delivery is free on orders over $25.</span></p>
+  <p class="clause" id="section-12-4"><span class="num">12.4</span> <span>Promo codes may expire and may have their own conditions. We may cancel a code, adjust an order, or take back a reward if there is a mistake or misuse.</span></p>
+  <p class="clause" id="section-12-5"><span class="num">12.5</span> <span>Free delivery removes the delivery fee only. Other fees, tax, and tips still apply. Contests and challenges may have their own rules.</span></p>
+</section>
+<section id="section-13">
+  <h2><span class="num">13.</span> Referrals</h2>
+  <p class="clause" id="section-13-1"><span class="num">13.1</span> <span>When a friend you refer places their first order of $10 or more, you each get one free delivery.</span></p>
+  <p class="clause" id="section-13-2"><span class="num">13.2</span> <span>Referral rewards have no cash value. You cannot refer yourself or a second account of your own. Abuse voids the reward.</span></p>
+</section>
+<section id="section-14">
+  <h2><span class="num">14.</span> Speedi Cash</h2>
+  <p>Speedi Cash is store credit that you can use only with Speedi. It does not expire. It cannot be cashed out or transferred. You lose it if your account is closed. These rules apply unless the law requires otherwise.</p>
+</section>
+<section id="section-15">
+  <h2><span class="num">15.</span> Group carts</h2>
+  <p class="clause" id="section-15-1"><span class="num">15.1</span> <span>In a group cart, either the host pays for everyone or everyone splits.</span></p>
+  <p class="clause" id="section-15-2"><span class="num">15.2</span> <span>In a split, each person pays for their own items and the tax on them, and the delivery fee is shared evenly. The app shows each person’s share, including any other fees and tip, before they pay.</span></p>
+  <p class="clause" id="section-15-3"><span class="num">15.3</span> <span>The host is responsible for the order and the delivery address.</span></p>
+</section>
+<section id="section-16">
+  <h2><span class="num">16.</span> Gifts and bulk orders</h2>
+  <p class="clause" id="section-16-1"><span class="num">16.1</span> <span>If you send an order to someone else, you confirm that they agree to receive it and to be contacted about the delivery.</span></p>
+  <p class="clause" id="section-16-2"><span class="num">16.2</span> <span>Bulk orders may need extra time and may have different prices and fees, which are shown in the app before you pay.</span></p>
+</section>
+<section id="section-17">
+  <h2><span class="num">17.</span> Age-restricted items (21+)</h2>
+  <p class="clause" id="section-17-1"><span class="num">17.1</span> <span>We check ID for 21+ items. When you order one, you confirm that you are at least 21 and are not buying it for anyone under 21.</span></p>
+  <p class="clause" id="section-17-2"><span class="num">17.2</span> <span>The person who accepts a 21+ item must be present, be at least 21, and show a valid government-issued photo ID. We may require that this be the person who placed the order. In a group cart, each person who adds a 21+ item must also be at least 21.</span></p>
+  <p class="clause" id="section-17-3"><span class="num">17.3</span> <span>The rider takes a photo of the ID, and we store it as described in our <a href="/privacy.html">Privacy Policy</a>. We may use other age checks too.</span></p>
+  <p class="clause" id="section-17-4"><span class="num">17.4</span> <span>We may refuse or cancel a 21+ item if we cannot verify age or identity, if the recipient is not eligible or appears intoxicated, or if the delivery would break a law, a rule, or a safety requirement.</span></p>
+  <p class="clause" id="section-17-5"><span class="num">17.5</span> <span>We do not leave 21+ items unattended.</span></p>
+  <p class="clause" id="section-17-6"><span class="num">17.6</span> <span>If you cancel, the 50% restocking fee in <a href="#section-8-4">Section 8.4</a> applies to 21+ items. If we refuse a 21+ item at the door under this <a href="#section-17">Section 17</a>, we will refund the price of that item and the tax on it. We may keep the delivery fee and other fees, and the tip still goes to the rider.</span></p>
+  <p class="clause" id="section-17-7"><span class="num">17.7</span> <span>You are responsible for following campus, housing, and building rules about 21+ items. If you use a false ID or order for someone under 21, we may close your account and report it to the authorities.</span></p>
+</section>
+<section id="section-18">
+  <h2><span class="num">18.</span> Product information</h2>
+  <p class="clause" id="section-18-1"><span class="num">18.1</span> <span>Most of the products we sell are made by other companies. Photos, descriptions, ingredients, nutrition facts, and allergen details often come from them and may be incomplete or out of date. Read the label before you use a product.</span></p>
+  <p class="clause" id="section-18-2"><span class="num">18.2</span> <span><strong>If you have an allergy, read the label every time. Our store handles products that contain common allergens, including peanuts, tree nuts, milk, eggs, wheat, soy, sesame, fish, and shellfish. We cannot promise that any product is free of allergens.</strong></span></p>
+  <p class="clause" id="section-18-3"><span class="num">18.3</span> <span>Any warranty on a product comes from its manufacturer. We pass it on to you where we are able to.</span></p>
+  <p class="clause" id="section-18-4"><span class="num">18.4</span> <span>Follow storage and use instructions, and put cold or frozen items away right after delivery.</span></p>
+</section>
+<section id="section-19">
+  <h2><span class="num">19.</span> Health products and emergencies</h2>
+  <p class="clause" id="section-19-1"><span class="num">19.1</span> <span>Nothing in the Services is medical advice. Read the label and ask a doctor or pharmacist if you have questions about a medicine or health product.</span></p>
+  <p class="clause" id="section-19-2"><span class="num">19.2</span> <span><strong>SPEEDI IS NOT AN EMERGENCY SERVICE. IN AN EMERGENCY, CALL 911.</strong> Do not rely on us to deliver any product that you need in an emergency.</span></p>
+</section>
+<section id="section-20">
+  <h2><span class="num">20.</span> Acceptable use</h2>
+  <p>You may use the Services only for lawful purposes. You may not:</p>
+  <ul>
+    <li>Break the law or these Terms, or help someone else do so.</li>
+    <li>Place fake orders, make false claims, or use a payment method without permission.</li>
+    <li>Impersonate anyone, or use another person’s account or information without permission.</li>
+    <li>Harass, threaten, discriminate against, or harm riders, staff, or other users.</li>
+    <li>Create multiple accounts, or misuse promos, points, referrals, or challenges.</li>
+    <li>Get around security, ID checks, delivery limits, or account restrictions.</li>
+    <li>Scrape, copy, or collect data from the Services, or use bots or automated tools on them.</li>
+    <li>Reverse engineer the Services, except where the law allows it despite this limit.</li>
+    <li>Upload malicious code, or interfere with or overload the Services.</li>
+    <li>Use the Services or their data to build a competing product or to train an AI model.</li>
+    <li>Send spam or advertising.</li>
+  </ul>
+</section>
+<section id="section-21">
+  <h2><span class="num">21.</span> Your content and feedback</h2>
+  <p class="clause" id="section-21-1"><span class="num">21.1</span> <span>“Your Content” means anything you submit through the Services, such as ratings, reviews, photos, posts, and messages. You keep any ownership you have in it.</span></p>
+  <p class="clause" id="section-21-2"><span class="num">21.2</span> <span>You give us a worldwide, nonexclusive, royalty-free, perpetual, transferable license, with the right to sublicense, to use, copy, store, change, publish, and display Your Content to run, improve, and promote our business. We will not publish your private support messages with your name without your permission. Our <a href="/privacy.html">Privacy Policy</a> covers personal information in Your Content.</span></p>
+  <p class="clause" id="section-21-3"><span class="num">21.3</span> <span>You confirm that you have the rights needed to submit Your Content and that it does not break the law or anyone’s rights. We may review, refuse, or remove any content, but we have no duty to do so.</span></p>
+  <p class="clause" id="section-21-4"><span class="num">21.4</span> <span>If you send us ideas or feedback, we may use them for any purpose without paying you or keeping them confidential.</span></p>
+</section>
+<section id="section-22">
+  <h2><span class="num">22.</span> Our content and brand</h2>
+  <p class="clause" id="section-22-1"><span class="num">22.1</span> <span>Speedi and its licensors own the Services, including the software, design, text, images, data, names, and logos. We give you a limited, personal, nontransferable license to use the Services for their intended purpose. We may end this license at any time. All other rights are reserved.</span></p>
+  <p class="clause" id="section-22-2"><span class="num">22.2</span> <span>You may not copy, change, distribute, or commercially use our content or brand without our written permission, except where the law allows it.</span></p>
+  <p class="clause" id="section-22-3"><span class="num">22.3</span> <span>If you believe something in the Services infringes your rights, email <a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a> with the details.</span></p>
+</section>
+<section id="section-23">
+  <h2><span class="num">23.</span> Messages and electronic notices</h2>
+  <p class="clause" id="section-23-1"><span class="num">23.1</span> <span>You agree that we and our riders may call, text, email, or send push notifications to you about your account, orders, and support, using the contact details you give us.</span></p>
+  <p class="clause" id="section-23-2"><span class="num">23.2</span> <span>We send marketing messages only if you opt in, and you can opt out at any time. Opting in is not a condition of buying anything. Message frequency varies. Message and data rates may apply. Reply STOP to end marketing texts or HELP for help. Wireless carriers are not liable for delayed or undelivered messages.</span></p>
+  <p class="clause" id="section-23-3"><span class="num">23.3</span> <span>You agree to receive agreements, notices, receipts, and other records electronically. We may give you notice by text, by email, in the app, or by posting on our website. Tell us if your phone number changes.</span></p>
+</section>
+<section id="section-24">
+  <h2><span class="num">24.</span> Other companies’ services</h2>
+  <p>The Services may link to or work with services from other companies, such as app stores, payment companies, maps, and social networks. Their terms apply to those services, and we are not responsible for them.</p>
+</section>
+<section id="section-25">
+  <h2><span class="num">25.</span> Speedi Drivers app</h2>
+  <p class="clause" id="section-25-1"><span class="num">25.1</span> <span>Only people we authorize may use the Speedi Drivers app. We may end access at any time, subject to any separate written agreement.</span></p>
+  <p class="clause" id="section-25-2"><span class="num">25.2</span> <span>Riders may use customer and order information only to complete the assigned delivery, and must protect it. Riders may not save, share, or reuse it, or contact a customer for any other reason.</span></p>
+  <p class="clause" id="section-25-3"><span class="num">25.3</span> <span>While a delivery is active, the app collects the rider’s location and shares it with that customer for tracking and the estimated arrival time.</span></p>
+  <p class="clause" id="section-25-4"><span class="num">25.4</span> <span>Riders take delivery photos as proof of delivery. For 21+ items, riders check the ID and take a photo of it. Riders may take these photos only through the app and may not keep copies.</span></p>
+  <p class="clause" id="section-25-5"><span class="num">25.5</span> <span>Riders must follow traffic, safety, and age-check laws, hold any license and insurance the law requires, and not handle a phone while moving.</span></p>
+  <p class="clause" id="section-25-6"><span class="num">25.6</span> <span>A rider’s pay, status, and other working terms are set by a separate agreement and the law. Nothing in these Terms decides or changes them, except that 100% of customer tips go to the rider.</span></p>
+</section>
+<section id="section-26">
+  <h2><span class="num">26.</span> Suspension and ending your account</h2>
+  <p class="clause" id="section-26-1"><span class="num">26.1</span> <span>You can delete your account in the app at any time, unless an order, a payment, or a Speedi+ membership is still active. When your account is closed, you lose your Speedi Points, Speedi Cash, and other rewards, unless the law requires otherwise. Closing your account does not cancel amounts you owe.</span></p>
+  <p class="clause" id="section-26-2"><span class="num">26.2</span> <span>We may suspend, limit, or close your account, or stop offering any part of the Services, at any time and for any lawful reason. Examples are a violation of these Terms, suspected fraud, repeated cancellations, refund claims, or payment disputes, and risk to our riders, users, or business. We do not have to give notice first unless the law requires it.</span></p>
+  <p class="clause" id="section-26-3"><span class="num">26.3</span> <span>Any part of these Terms that by its nature should continue will continue after your account ends. This includes Sections 5, 9, 14, 21, 22, and 27 through 34.</span></p>
+</section>
+<section id="section-27">
+  <h2><span class="num">27.</span> Disclaimers</h2>
+  <p class="clause" id="section-27-1"><span class="num">27.1</span> <span><strong>THE SERVICES AND ALL PRODUCTS ARE PROVIDED “AS IS” AND “AS AVAILABLE.” TO THE FULLEST EXTENT THE LAW ALLOWS, SPEEDI DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NONINFRINGEMENT.</strong></span></p>
+  <p class="clause" id="section-27-2"><span class="num">27.2</span> <span><strong>WE DO NOT PROMISE THAT THE SERVICES WILL BE UNINTERRUPTED, SECURE, OR FREE OF ERRORS, THAT PRODUCTS WILL BE AVAILABLE, OR THAT DELIVERY WILL HAPPEN BY A CERTAIN TIME.</strong></span></p>
+  <p class="clause" id="section-27-3"><span class="num">27.3</span> <span>Some laws do not allow certain disclaimers, so parts of this <a href="#section-27">Section 27</a> may not apply to you.</span></p>
+</section>
+<section id="section-28">
+  <h2><span class="num">28.</span> Limits on liability</h2>
+  <p class="clause" id="section-28-1"><span class="num">28.1</span> <span><strong>TO THE FULLEST EXTENT THE LAW ALLOWS, SPEEDI AND ITS PARENT, AFFILIATES, OWNERS, OFFICERS, EMPLOYEES, RIDERS, CONTRACTORS, AGENTS, SUPPLIERS, AND LICENSORS (THE “SPEEDI PARTIES”) ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, DATA, OR GOODWILL.</strong></span></p>
+  <p class="clause" id="section-28-2"><span class="num">28.2</span> <span><strong>TO THE FULLEST EXTENT THE LAW ALLOWS, THE SPEEDI PARTIES ARE NOT LIABLE FOR LOSS CAUSED BY LATE OR MISSED DELIVERY, ITEMS LEFT AT YOUR REQUEST, INFORMATION YOU GAVE US THAT WAS WRONG, MISUSE OF A PRODUCT, UNAUTHORIZED USE OF YOUR ACCOUNT, THE ACTS OF OTHER USERS OR COMPANIES, OR EVENTS OUTSIDE OUR REASONABLE CONTROL.</strong></span></p>
+  <p class="clause" id="section-28-3"><span class="num">28.3</span> <span><strong>TO THE FULLEST EXTENT THE LAW ALLOWS, THE SPEEDI PARTIES’ TOTAL LIABILITY FOR ALL CLAIMS RELATED TO THE SERVICES OR THESE TERMS WILL NOT EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID US FOR THE ORDER THE CLAIM IS ABOUT AND (B) $100.</strong></span></p>
+  <p class="clause" id="section-28-4"><span class="num">28.4</span> <span>These limits apply to every kind of claim, including contract, negligence, strict liability, and statutory claims, even if we knew the loss was possible and even if a remedy fails its essential purpose.</span></p>
+  <p class="clause" id="section-28-5"><span class="num">28.5</span> <span><strong>YOU MUST START ANY CLAIM WITHIN ONE YEAR AFTER IT ARISES. AFTER THAT, THE CLAIM IS PERMANENTLY BARRED, UNLESS THE LAW GIVES YOU MORE TIME THAT A CONTRACT CANNOT SHORTEN.</strong></span></p>
+  <p class="clause" id="section-28-6"><span class="num">28.6</span> <span>Nothing in these Terms limits liability for gross negligence, intentional misconduct, or anything else that the law does not allow us to limit.</span></p>
+</section>
+<section id="section-29">
+  <h2><span class="num">29.</span> Your responsibility to us</h2>
+  <p>To the extent the law allows, you will defend, indemnify, and hold harmless the Speedi Parties from third-party claims, losses, and costs, including reasonable attorneys’ fees, that result from your violation of these Terms or the law, your misuse of the Services, Your Content, or your violation of someone else’s rights. We may take over the defense of a claim, and you will cooperate with us. You do not have to cover losses to the extent a Speedi Party caused them.</p>
+</section>
+<section id="section-30">
+  <h2><span class="num">30.</span> Disputes and arbitration</h2>
+  <p class="clause" id="section-30-1"><span class="num">30.1</span> <span><strong>Talk to us first.</strong> Before starting a claim, you or we must send the other a written notice of the dispute. It must include the sender’s name, the account phone number or email, what happened, and the result the sender wants. Send yours to <a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a> with the subject “Dispute Notice.” We will send ours to the phone number or email on your account. Both sides will try in good faith to settle the dispute for 30 days, including by phone or video call if either side asks. Filing deadlines are paused during those 30 days. Neither side may start arbitration or a lawsuit until the 30 days end, except to ask a court for urgent relief under <a href="#section-30-3">Section 30.3</a>.</span></p>
+  <p class="clause" id="section-30-2"><span class="num">30.2</span> <span><strong>Agreement to arbitrate.</strong> Any dispute between you and Speedi, or between you and another Speedi Party, that relates to the Services, orders, products, delivery, messages, advertising, privacy, or these Terms will be decided by binding individual arbitration and not in court. This includes disputes that arose before you accepted these Terms, to the extent the law allows. It does not include disputes already filed when you accepted. The Federal Arbitration Act governs this <a href="#section-30">Section 30</a>.</span></p>
+  <p class="clause" id="section-30-3"><span class="num">30.3</span> <span><strong>Exceptions.</strong> Either side may bring an individual claim in small claims court. Either side may ask a court for an order to stop misuse of intellectual property or unauthorized access to the Services. You may also report a problem to any government agency.</span></p>
+  <p class="clause" id="section-30-4"><span class="num">30.4</span> <span><strong>BY AGREEING TO ARBITRATE, YOU AND SPEEDI EACH GIVE UP THE RIGHT TO HAVE ARBITRATED CLAIMS DECIDED BY A JUDGE OR JURY.</strong></span></p>
+  <p class="clause" id="section-30-5"><span class="num">30.5</span> <span><strong>CLASS ACTION WAIVER. YOU AND SPEEDI MAY BRING CLAIMS AGAINST EACH OTHER ONLY IN AN INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR MEMBER IN ANY CLASS, COLLECTIVE, CONSOLIDATED, OR REPRESENTATIVE CASE.</strong> The arbitrator may not combine more than one person’s claims, except under <a href="#section-30-8">Section 30.8</a>, and may award relief only to the individual who asked for it.</span></p>
+  <p class="clause" id="section-30-6"><span class="num">30.6</span> <span><strong>How arbitration works.</strong> The American Arbitration Association (“AAA”) will run the arbitration under its Consumer Arbitration Rules, available at <a href="https://www.adr.org" rel="noopener" target="_blank">adr.org</a>. One arbitrator will decide the case. The arbitration will be based on documents, phone, or video unless either side asks for an in-person hearing. An in-person hearing will be in Orange County, North Carolina, or in the U.S. county where you live, as you choose. The arbitrator must follow the law and these Terms, may award an individual any relief a court could award, and will give a short written decision. A court with authority may enter judgment on the award. The arbitrator decides all issues, except that a court decides whether this <a href="#section-30">Section 30</a> is valid and enforceable and whether <a href="#section-30-1">Section 30.1</a> was followed.</span></p>
+  <p class="clause" id="section-30-7"><span class="num">30.7</span> <span><strong>Costs.</strong> The AAA’s consumer fee schedule decides who pays which arbitration fees. Each side pays its own lawyers unless the law says otherwise. The arbitrator may order a side to pay the other’s fees and costs if a claim was frivolous or filed for an improper purpose, where the law allows.</span></p>
+  <p class="clause" id="section-30-8"><span class="num">30.8</span> <span><strong>Many similar claims.</strong> If 25 or more similar claims are filed against us by the same or coordinated lawyers, the AAA’s Mass Arbitration Supplementary Rules and fee schedule apply. Both sides will work with the AAA to resolve the claims in groups so that they are handled fairly and efficiently. Filing deadlines are paused for claims that are waiting to be heard.</span></p>
+  <p class="clause" id="section-30-9"><span class="num">30.9</span> <span><strong>Your right to opt out.</strong> You can opt out of this <a href="#section-30">Section 30</a> by emailing <a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a> with the subject “Arbitration Opt Out” within 30 days after you first accept these Terms. Include your name and the phone number on your account. Opting out does not affect the rest of these Terms or your use of the Services.</span></p>
+  <p class="clause" id="section-30-10"><span class="num">30.10</span> <span><strong>If part of this Section cannot be enforced.</strong> If the class action waiver cannot be enforced for a claim, that claim will go to court after the other claims have been arbitrated. If any other part cannot be enforced, the rest still applies.</span></p>
+  <p class="clause" id="section-30-11"><span class="num">30.11</span> <span><strong>Changes.</strong> We will give you at least 30 days’ notice of any material change to this <a href="#section-30">Section 30</a>. The change will not apply to a dispute that either side had already described in a notice under <a href="#section-30-1">Section 30.1</a>. If the AAA cannot or will not handle a case, the two sides will agree on another arbitrator or ask a court to appoint one.</span></p>
+</section>
+<section id="section-31">
+  <h2><span class="num">31.</span> Governing law and courts</h2>
+  <p>North Carolina law and applicable federal law govern these Terms and any dispute between us, without regard to conflict of law rules. If a dispute is allowed to go to court, other than small claims, it must be brought in the state courts in Orange County, North Carolina, or the United States District Court for the Middle District of North Carolina. You and Speedi agree to the authority of those courts.</p>
+</section>
+<section id="section-32">
+  <h2><span class="num">32.</span> Changes to these Terms</h2>
+  <p>We may add to, remove, or change any part of these Terms at any time, including terms about prices, fees, orders, cancellations, refunds, memberships, rewards, liability, and how disputes are resolved. We will post the new Terms with a new effective date. If a change is material, we will also tell you by text, by email, or in the app. Changes apply from the effective date forward. If you keep using the Services after that date, you accept the new Terms. If you do not agree, stop using the Services and close your account.</p>
+</section>
+<section id="section-33">
+  <h2><span class="num">33.</span> App stores</h2>
+  <p>If you downloaded an app from Apple or Google:</p>
+  <ul>
+    <li>These Terms are between you and Speedi, not Apple or Google. They are not responsible for the app, its content, or its support.</li>
+    <li>You may use the app only on a device you own or control, and only as the app store’s rules allow.</li>
+    <li>If the app does not meet an applicable warranty, you may tell the app store, and it may refund any price you paid for the app. It has no other warranty obligation, to the fullest extent the law allows.</li>
+    <li>Apple and Google are not responsible for claims about the app, including product liability, legal compliance, consumer protection, and intellectual property claims.</li>
+    <li>You confirm that you are not in a country under a U.S. government embargo and are not on a U.S. government list of restricted parties.</li>
+    <li>Apple and its subsidiaries are third-party beneficiaries of these Terms for Apple devices and may enforce them against you.</li>
+  </ul>
+</section>
+<section id="section-34">
+  <h2><span class="num">34.</span> General terms</h2>
+  <p class="clause" id="section-34-1"><span class="num">34.1</span> <span><strong>Whole agreement.</strong> These Terms and the extra terms in <a href="#section-1-3">Section 1.3</a> are the whole agreement between you and Speedi about the Services. They replace earlier versions, including our earlier Terms of Service.</span></p>
+  <p class="clause" id="section-34-2"><span class="num">34.2</span> <span><strong>If a term cannot be enforced.</strong> It will be enforced as far as the law allows, and the rest of these Terms will stay in effect. <a href="#section-30-10">Section 30.10</a> applies to <a href="#section-30">Section 30</a>.</span></p>
+  <p class="clause" id="section-34-3"><span class="num">34.3</span> <span><strong>No waiver.</strong> If we do not enforce a term, we have not given up the right to enforce it later.</span></p>
+  <p class="clause" id="section-34-4"><span class="num">34.4</span> <span><strong>Transfer.</strong> You may not transfer your rights or duties under these Terms without our written permission. We may transfer ours at any time, including to an affiliate or as part of a financing, merger, or sale.</span></p>
+  <p class="clause" id="section-34-5"><span class="num">34.5</span> <span><strong>Events outside our control.</strong> We are not responsible for delay or failure caused by events outside our reasonable control, such as weather, power or internet outages, supplier problems, labor issues, campus closures, emergencies, and government action.</span></p>
+  <p class="clause" id="section-34-6"><span class="num">34.6</span> <span><strong>Other people.</strong> The Speedi Parties may enforce Sections 27 through 30. Except for them and the app stores in <a href="#section-33">Section 33</a>, no one else has rights under these Terms.</span></p>
+  <p class="clause" id="section-34-7"><span class="num">34.7</span> <span><strong>Reading these Terms.</strong> “Including” and “such as” mean “including without limitation.” Headings are for convenience only.</span></p>
+</section>
+<section id="section-35">
+  <h2><span class="num">35.</span> Contact</h2>
+  <p>For help with an order, use “Get help” on the order screen in the app. For anything else, or if you cannot use the app:</p>
+  <address>Speedi Delivery LLC<br>140 W Franklin St, Suite 160<br>Chapel Hill, NC 27514<br><a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a></address>
+</section>
+  </div>
+</div>
 </main>
-<footer class="footer"><div><strong>SPEEDI ⚡</strong><span>Chapel Hill, NC</span></div><nav class="footer-links" aria-label="Footer"><a href="support.html">Support &amp; refunds</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a><a href="applicant-privacy.html">Applicant privacy</a></nav></footer><script src="script.js"></script>
+<footer class="footer">
+  <div class="wrap">
+    <div class="who">
+      <p class="slogan">Every Need. Speed&nbsp;Guaranteed.</p>
+      <address>140 W Franklin St, Suite 160<br>Chapel Hill, NC 27514<br><a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a></address>
+    </div>
+    <nav aria-label="Speedi">
+      <h2>Speedi</h2>
+      <ul>
+        <li><a href="/#products">Shop</a></li>
+        <li><a href="/#prices">Prices</a></li>
+        <li><a href="/#app">Speedi 2.0</a></li>
+        <li><a href="/work.html">Work here</a></li>
+        <li><a href="https://www.instagram.com/speedi.delivery/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Help">
+      <h2>Help</h2>
+      <ul>
+        <li><a href="/support.html">Support &amp; refunds</a></li>
+        <li><a href="/delete-account/">Delete your account</a></li>
+        <li><a href="/accessibility.html">Accessibility</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h2>Legal</h2>
+      <ul>
+        <li><a href="/terms.html">Terms of Use</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/applicant-privacy.html">Applicant privacy</a></li>
+      </ul>
+    </nav>
+    <p class="legal small">© <span data-year>2026</span> Speedi Delivery LLC</p>
+  </div>
+</footer>
+<script src="/script.js"></script>
 </body>
 </html>

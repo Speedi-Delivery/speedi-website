@@ -2,46 +2,259 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Speedi</title>
-<meta name="description" content="How Speedi Delivery LLC handles information in its website, customer app, and driver app.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<meta name="description" content="What Speedi collects, how we use it, who we disclose it to, and the choices you have.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#F5AE38">
+<link rel="stylesheet" href="/styles.css">
+<script>/* A bike swept the last page away, so this one opens from behind it. See script.js */
+try{if(Date.now()-sessionStorage.sweep<8000)document.documentElement.classList.add("arriving");sessionStorage.removeItem("sweep")}catch{}</script>
 </head>
 <body>
-<nav class="nav">
-  <a href="index.html" class="nav-logo"><img src="logo.jpg" alt="Speedi logo"><span>SPEEDI</span></a>
-  <div class="nav-links">
-    <a href="index.html#how">How it works</a><a href="index.html#products">Shop</a><a href="work.html" class="nav-work">Work here</a><a href="support.html">Help</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Speedi home"><svg class="mark" viewBox="43 12 109 119" aria-hidden="true"><path d="M55.38 122.5H55.38L120.09 84.21L100.83 78.91L135.83 49.5H135.83L141.49 44.74L149.86 128.5H45.24ZM51.94 120.76 51.93 120.9 51.63 120.76 45.38 126.01 53.64 43.5H138.26L128.12 49.5H128.12L73.89 81.58L92.48 86.69ZM136.65 56.65 113.43 76.16 135.31 82.18 67.17 122.5H143.24ZM116.33 49.5H59.06L52.79 112.2L79.87 89.45L58.67 83.62ZM78.5 37.5V33Q78.5 25.13 84.06 19.56Q89.63 14 97.5 14Q105.37 14 110.94 19.56Q116.5 25.13 116.5 33V37.5H110.5V33Q110.5 27.62 106.69 23.81Q102.88 20 97.5 20Q92.12 20 88.31 23.81Q84.5 27.62 84.5 33V37.5Z"/></svg><svg class="word" viewBox="47 145 101 34.5" aria-hidden="true"><path d="M47.32 170.9V169.02H52.21V171.28Q52.21 174.48 54.9 174.48Q56.22 174.48 56.9 173.71Q57.58 172.93 57.58 171.19Q57.58 169.12 56.64 167.54Q55.7 165.96 53.15 163.75Q49.95 160.92 48.68 158.64Q47.41 156.36 47.41 153.48Q47.41 149.58 49.39 147.43Q51.37 145.29 55.13 145.29Q58.85 145.29 60.76 147.43Q62.67 149.58 62.67 153.58V154.94H57.77V153.25Q57.77 151.55 57.11 150.78Q56.45 150 55.18 150Q52.59 150 52.59 153.15Q52.59 154.94 53.56 156.5Q54.52 158.05 57.06 160.26Q60.31 163.09 61.54 165.4Q62.76 167.7 62.76 170.81Q62.76 174.86 60.76 177.03Q58.76 179.19 54.94 179.19Q51.18 179.19 49.25 177.05Q47.32 174.91 47.32 170.9ZM66.9 145.76H74.53Q78.39 145.76 80.32 147.83Q82.25 149.91 82.25 153.91V157.16Q82.25 161.16 80.32 163.23Q78.39 165.3 74.53 165.3H72.08V178.72H66.9ZM74.53 160.59Q75.8 160.59 76.44 159.89Q77.07 159.18 77.07 157.49V153.58Q77.07 151.88 76.44 151.18Q75.8 150.47 74.53 150.47H72.08V160.59ZM86.25 145.76H100.38V150.47H91.43V159.18H98.54V163.89H91.43V174.01H100.38V178.72H86.25ZM104.52 145.76H118.64V150.47H109.7V159.18H116.81V163.89H109.7V174.01H118.64V178.72H104.52ZM122.79 145.76H130.7Q134.56 145.76 136.49 147.83Q138.42 149.91 138.42 153.91V170.57Q138.42 174.58 136.49 176.65Q134.56 178.72 130.7 178.72H122.79ZM130.6 174.01Q131.87 174.01 132.56 173.26Q133.24 172.51 133.24 170.81V153.67Q133.24 151.98 132.56 151.22Q131.87 150.47 130.6 150.47H127.97V174.01ZM142.61 145.76H147.79V178.72H142.61Z"/></svg></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="/#products">Shop</a>
+      <a href="/#prices">Prices</a>
+      <a href="/#app">Speedi 2.0</a>
+      <a href="/support.html">Support</a>
+      <a href="/work.html">Work here</a>
+      <a class="btn" href="/app/" data-app>Get the app</a>
+    </nav>
   </div>
-  <button class="nav-burger" aria-label="Menu">☰</button>
-</nav>
-<header class="page-hero"><div class="page-hero-inner"><p class="eyebrow">Speedi website &amp; apps</p><h1>Privacy <span class="hl">Policy.</span></h1><p>How Speedi Delivery LLC handles information in the website, customer app, and driver app.</p></div></header>
-<main class="policy-page">
-  <p class="policy-meta">Effective date: September 23, 2026</p>
-  <div class="policy-callout">This policy applies to the Speedi website, the Speedi customer app, and the Speedi Driver app (together, “Speedi”). It does not replace the terms, disclosures, or permissions presented in the apps or at checkout.</div>
-  <h2>Information we collect</h2>
-  <h3>Customer app and website</h3>
-  <ul><li>Account and contact information, including name, email address, phone number, and account-verification information.</li><li>Delivery information, including saved addresses, delivery instructions, order contents, order history, tips, and support messages.</li><li>Payment and transaction information. Card details are entered through Stripe; Speedi does not intentionally store full payment-card numbers.</li><li>Device location only when you choose to grant permission for address selection or delivery-related features. We may retain the delivery address and associated coordinates you save or use for an order.</li><li>Push-notification device tokens and settings needed to send transactional notifications, such as order-status updates.</li><li>Website contact or work-application information, including the information you choose to submit through our forms.</li></ul>
-  <h3>Driver app</h3>
-  <ul><li>Driver account and contact information.</li><li>Order-assignment information needed to complete a delivery, including a customer's name, phone number, delivery address, instructions, and order details.</li><li>Delivery proof photos and, only for orders that require age verification, ID-verification records.</li><li>Push-notification device tokens and settings used for operational notifications, such as order assignments.</li></ul>
-  <h3>Information collected automatically</h3>
-  <p>Our apps and services may process device, browser, network, session, diagnostic, and security information necessary to operate, secure, troubleshoot, and prevent misuse of Speedi. The website also loads fonts from Google Fonts.</p>
-  <h2>How we use information</h2>
-  <ul><li>Create and maintain accounts, process and deliver orders, provide support, and communicate about requested services.</li><li>Send account-verification, order, safety, and operational notifications. Where you choose to receive promotional messages, you may opt out through the message, device settings, or by contacting us.</li><li>Verify age when legally required, maintain delivery records, and protect customers, drivers, and Speedi.</li><li>Operate, secure, troubleshoot, and improve our website, apps, and services.</li><li>Meet legal obligations and enforce the <a href="terms.html">Terms of Service</a>.</li></ul>
-  <h2>Service providers and disclosures</h2>
-  <p>We use providers that process information on our behalf to run Speedi, including Stripe for payment processing, Firebase for push messaging, Google services for maps and geocoding, Twilio for text messaging, Cloudflare for website and file infrastructure, AWS-hosted application services, and FormSubmit for website-form delivery. These providers may use information only as needed to provide their services to Speedi.</p>
-  <p>We do not sell or rent personal information. Mobile numbers, SMS opt-in information, and SMS consent are not sold, rented, leased, or shared with third parties or affiliates for their own marketing or promotional purposes. We may disclose information when required by law, to protect people or services, or as part of a lawful business reorganization.</p>
-  <h2>Retention and security</h2>
-  <p>We retain information for as long as reasonably necessary to provide the service, maintain order and payment records, meet legal obligations, resolve disputes, and protect our services. We use reasonable administrative, technical, and organizational safeguards, but no system is perfectly secure. Please do not send sensitive information through website forms unless we specifically request it through a secure process.</p>
-  <h2>Your choices and requests</h2>
-  <p>To delete your Speedi or Speedi Drivers account, follow our <a href="/delete-account/">account deletion instructions</a>.</p>
-  <p>You can manage location and notification permissions in your device settings. You may ask us to access, correct, or delete personal information, subject to applicable law and legitimate recordkeeping needs. Email <a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a> from the address connected to your request; we may need to verify your identity before responding.</p>
-  <h2>Changes and contact</h2>
-  <p>We may update this policy when our practices or legal obligations change and will post the revised policy with a new effective date. Contact Speedi Delivery LLC at <a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a> or 140 W Franklin St, Unit 160, Chapel Hill, NC 27514.</p>
+</header>
+<main id="main">
+<div class="page"><div class="wrap">
+  <h1>Privacy Policy</h1>
+  <p class="meta"><span>Effective date: January 1, 2027</span><a href="/terms.html">Terms of Use</a><button type="button" class="print">Print or save as PDF</button></p>
+</div></div>
+<div class="readway" aria-hidden="true"><div class="rider loaded"></div></div>
+<div class="wrap doc has-road">
+  <details class="toc" open>
+    <summary>Jump to a section</summary>
+    <nav aria-label="Sections">
+        <a href="#section-1"><span class="num">1</span><span>What this Policy covers</span></a>
+        <a href="#section-2"><span class="num">2</span><span>Information we collect</span></a>
+        <a href="#section-3"><span class="num">3</span><span>How we use information</span></a>
+        <a href="#section-4"><span class="num">4</span><span>When we disclose information</span></a>
+        <a href="#section-5"><span class="num">5</span><span>Messages and live order updates</span></a>
+        <a href="#section-6"><span class="num">6</span><span>Cookies and similar tools</span></a>
+        <a href="#section-7"><span class="num">7</span><span>Location on your phone</span></a>
+        <a href="#section-8"><span class="num">8</span><span>ID checks for 21+ items</span></a>
+        <a href="#section-9"><span class="num">9</span><span>Riders</span></a>
+        <a href="#section-10"><span class="num">10</span><span>How long we keep information</span></a>
+        <a href="#section-11"><span class="num">11</span><span>Deleting your account</span></a>
+        <a href="#section-12"><span class="num">12</span><span>Your other choices</span></a>
+        <a href="#section-13"><span class="num">13</span><span>Security</span></a>
+        <a href="#section-14"><span class="num">14</span><span>Children</span></a>
+        <a href="#section-15"><span class="num">15</span><span>State privacy laws</span></a>
+        <a href="#section-16"><span class="num">16</span><span>Privacy disputes</span></a>
+        <a href="#section-17"><span class="num">17</span><span>Changes to this Policy</span></a>
+        <a href="#section-18"><span class="num">18</span><span>Contact</span></a>
+    </nav>
+  </details>
+  <div class="text">
+  <p>Speedi Delivery LLC (“Speedi,” “we,” “us”) runs the speedi.delivery website, the Speedi customer app, the Speedi Drivers app, and other Speedi apps and features that link to this Policy (together, the “Services”). This Policy explains what we collect, how we use it, who we disclose it to, and the choices you have. “Rider” means anyone who delivers orders for us.</p>
+<section id="section-1">
+  <h2><span class="num">1.</span> What this Policy covers</h2>
+  <p>This Policy applies to customers, riders, website visitors, and anyone who contacts us. One Speedi account may work across several Speedi apps, and information from one Speedi app may be used in another. Job applicants should also read our <a href="/applicant-privacy.html">Applicant Privacy Notice</a>.</p>
+  <p>This Policy does not cover companies we do not control, even if we link to them or work with them.</p>
+</section>
+<section id="section-2">
+  <h2><span class="num">2.</span> Information we collect</h2>
+  <table>
+    <thead><tr><th scope="col">Category</th><th scope="col">What it includes</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Account and contact</th><td>Your phone number, name, and account settings. You sign in with your phone number and a code we text you. We have your email only if you give it to us, for example when you contact support.</td></tr>
+      <tr><th scope="row">Orders and delivery</th><td>Delivery addresses and their map coordinates, delivery instructions, items, order history, cancellation and refund requests, tips, star ratings, and delivery photos</td></tr>
+      <tr><th scope="row">Payment</th><td>Payment method type, last four digits, billing details, and transaction status. Card numbers are entered through Stripe or your payment wallet. We do not intentionally store full card numbers.</td></tr>
+      <tr><th scope="row">Membership and rewards</th><td>Speedi+ membership status, Speedi Points history, Speedi Cash, promos used, and referrals, including who invited whom</td></tr>
+      <tr><th scope="row">Group carts</th><td>Who is in the cart, what each person added, and what each person paid</td></tr>
+      <tr><th scope="row">21+ ID checks</th><td>A photo of the government-issued ID shown at the door, the information on it, and the time and result of the check.</td></tr>
+      <tr><th scope="row">Device location</th><td>Your phone’s location, only if you choose to grant permission</td></tr>
+      <tr><th scope="row">Communications</th><td>Support messages, emails, texts, call records, photos you send us, survey answers, reviews, and messages sent through social media</td></tr>
+      <tr><th scope="row">Device and usage</th><td>Device model, operating system, app version, device identifiers, tokens for notifications and live order updates, IP address, browser, pages and screens viewed, searches, crash reports, and security logs</td></tr>
+      <tr><th scope="row">Riders</th><td>Contact details, availability, order assignments, location while a delivery is active, delivery records and photos, ratings, and support history</td></tr>
+      <tr><th scope="row">Other content</th><td>Anything else you submit through a Speedi app or our website forms</td></tr>
+    </tbody>
+  </table>
+  <p>We get this information from you, your device, riders, other users (for example, when someone adds you to a group cart), and companies that work with us.</p>
+  <p>If you give us information about someone else, you confirm that you are allowed to share it. Please do not send payment card numbers, Social Security numbers, or ID photos through our website forms or by email.</p>
+</section>
+<section id="section-3">
+  <h2><span class="num">3.</span> How we use information</h2>
+  <p>We use information to:</p>
+  <ul>
+    <li>Create and run accounts, including one account across Speedi apps.</li>
+    <li>Take, price, pack, deliver, track, cancel, and refund orders.</li>
+    <li>Process payments, fees, tips, Speedi Cash, points, promos, referrals, and memberships.</li>
+    <li>Check ID for 21+ items.</li>
+    <li>Send order, account, safety, and service messages, and marketing if you opt in.</li>
+    <li>Answer questions and solve problems.</li>
+    <li>Suggest products and offers that may interest you.</li>
+    <li>Plan inventory, staffing, delivery areas, prices, fees, and promotions.</li>
+    <li>Study, test, develop, and improve our products and services.</li>
+    <li>Detect and prevent fraud, false claims, abuse, security problems, and harm to people or property.</li>
+    <li>Follow the law, keep records, enforce our <a href="/terms.html">Terms of Use</a>, and handle disputes.</li>
+    <li>Do anything else we describe when we collect the information, or that you agree to.</li>
+  </ul>
+  <p>We may use automated tools, including AI, for these purposes.</p>
+  <p>We may combine information or remove details that identify you. We may use and disclose information that no longer reasonably identifies you for any lawful purpose.</p>
+</section>
+<section id="section-4">
+  <h2><span class="num">4.</span> When we disclose information</h2>
+  <p><strong>We do not sell or rent your personal information, and we do not give it to other companies for their own marketing.</strong></p>
+  <p>We disclose information to:</p>
+  <ul>
+    <li><strong>Service providers</strong> that work for us. The main ones are listed below, and the list may change.</li>
+    <li><strong>Riders,</strong> who receive what they need to complete your order: your name, phone number, address, instructions, and order details.</li>
+    <li><strong>Customers,</strong> who can see their rider’s name, location, and estimated arrival time while their delivery is active.</li>
+    <li><strong>People in your group cart,</strong> who can see your name and the items you added.</li>
+    <li><strong>People you refer or who refer you,</strong> who may see your name and whether the reward was earned.</li>
+    <li><strong>Our parent company, subsidiaries, and affiliates,</strong> for the purposes in this Policy.</li>
+    <li><strong>Professional advisers,</strong> such as lawyers, accountants, auditors, and insurers.</li>
+    <li><strong>Authorities and others,</strong> when we believe it is reasonably necessary to follow the law or a legal request, enforce our terms, investigate fraud or false claims, or protect the rights, property, or safety of Speedi, our users, our riders, or the public.</li>
+    <li><strong>Parties to a business deal,</strong> such as a financing, merger, sale, reorganization, or bankruptcy involving all or part of our business. Information may be reviewed before the deal closes and transferred as part of it.</li>
+    <li><strong>Anyone else,</strong> when you ask us to or agree.</li>
+  </ul>
+  <table>
+    <thead><tr><th scope="col">Provider</th><th scope="col">What it does for us</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Stripe</th><td>Payments, refunds, payment fraud checks, and Speedi+ billing</td></tr>
+      <tr><th scope="row">Supabase</th><td>Database and sign-in</td></tr>
+      <tr><th scope="row">Vercel</th><td>Servers</td></tr>
+      <tr><th scope="row">Twilio</th><td>Sign-in codes by text message</td></tr>
+      <tr><th scope="row">Google</th><td>Push notifications through Firebase, maps and address lookup, and website fonts</td></tr>
+      <tr><th scope="row">Apple</th><td>Push notifications, live order updates on Apple devices, and Apple Pay</td></tr>
+      <tr><th scope="row">Cloudflare</th><td>Website delivery, security, and file storage</td></tr>
+      <tr><th scope="row">Amazon Web Services</th><td>Hosting for our earlier app system</td></tr>
+      <tr><th scope="row">FormSubmit</th><td>Delivery of website forms to our inbox</td></tr>
+    </tbody>
+  </table>
+  <p>Service providers and affiliates that receive personal information from us must protect it at least as well as this Policy describes.</p>
+</section>
+<section id="section-5">
+  <h2><span class="num">5.</span> Messages and live order updates</h2>
+  <p><strong>Sign-in and service messages.</strong> We text you sign-in codes. We and our riders may also send push notifications, text, call, or email you about your account, orders, safety, and support. Message frequency varies. Message and data rates may apply. Reply HELP to a text from us for help.</p>
+  <p><strong>Marketing messages.</strong> We send marketing only if you opt in. Opting in is not a condition of buying anything. You can opt out at any time by replying STOP to a marketing text, using the unsubscribe link in an email, or turning off notifications in your settings. We may still send messages about your orders and account.</p>
+  <p><strong>We do not sell, rent, or share mobile numbers, text message opt-in information, or text message consent with third parties or affiliates for their own marketing.</strong></p>
+  <p><strong>Lock screen and Dynamic Island.</strong> The app uses a device token so that the progress of your order can show on your lock screen and in the Dynamic Island. You can turn this off in your device settings.</p>
+</section>
+<section id="section-6">
+  <h2><span class="num">6.</span> Cookies and similar tools</h2>
+  <p>Our website and apps use cookies, local storage, software kits, and similar tools to keep you signed in, remember your cart and settings, keep the Services secure, fix problems, and understand how the Services are used. We may also use them to measure our own advertising.</p>
+  <p>You can block or delete cookies in your browser. We do not respond to browser “Do Not Track” signals.</p>
+</section>
+<section id="section-7">
+  <h2><span class="num">7.</span> Location on your phone</h2>
+  <p>We collect your phone’s location only if you choose to grant permission, and only for address selection and delivery features. You can turn it off in your device settings and type an address instead.</p>
+</section>
+<section id="section-8">
+  <h2><span class="num">8.</span> ID checks for 21+ items</h2>
+  <p>We check ID for 21+ items. When a 21+ item is delivered, the rider looks at the government-issued photo ID of the person accepting it and takes a photo of the ID in the Speedi Drivers app. We store that photo.</p>
+  <p>We use ID photos and check records to confirm age, show that we checked ID, follow the law, prevent fraud, and handle disputes.</p>
+</section>
+<section id="section-9">
+  <h2><span class="num">9.</span> Riders</h2>
+  <p>The Speedi Drivers app collects a rider’s location only while a delivery is active. We show it to the customer for that delivery so they can track the order and see the estimated arrival time. We also use it to confirm deliveries and support safety. We do not keep it longer than we need it.</p>
+  <p>Riders take delivery photos as proof of delivery and ID photos for 21+ items.</p>
+</section>
+<section id="section-10">
+  <h2><span class="num">10.</span> How long we keep information</h2>
+  <p>We keep information for as long as we reasonably need it for the purposes in this Policy. How long depends on the type of information, whether your account is open, tax and accounting rules, fraud and safety needs, and whether there is a dispute or legal claim.</p>
+  <p>We keep ID photos and ID check records only as long as we need them for the purposes in <a href="#section-8">Section 8</a>.</p>
+</section>
+<section id="section-11">
+  <h2><span class="num">11.</span> Deleting your account</h2>
+  <p>You can delete your account in the app under Profile, then Delete Account. We will text you a new sign-in code to confirm that it is you. If you cannot get into the app, follow our <a href="/delete-account/">account deletion instructions</a> or email us.</p>
+  <p>You cannot delete your account while an order, a payment, or a Speedi+ membership is still active.</p>
+  <p>When your account is deleted:</p>
+  <ul>
+    <li>Your Speedi Points, Speedi Cash, and order history are erased. We cannot bring them back.</li>
+    <li>We keep payment records as the law requires.</li>
+    <li>We may keep ID check records, and records we need for safety, fraud prevention, or a dispute, for as long as we need them for those reasons.</li>
+    <li>Copies in backups are removed on their normal cycle.</li>
+  </ul>
+</section>
+<section id="section-12">
+  <h2><span class="num">12.</span> Your other choices</h2>
+  <ul>
+    <li><strong>Account information:</strong> review and update it in the app.</li>
+    <li><strong>Access, correction, or deletion requests:</strong> email <a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a> and include the phone number on your account.</li>
+    <li><strong>Marketing:</strong> opt out at any time as described in <a href="#section-5">Section 5</a>.</li>
+    <li><strong>Location, camera, and notifications:</strong> change them in your device settings.</li>
+  </ul>
+  <p>We may need to verify your identity before we act. We may decline or limit a request when the law allows, for example when we cannot verify you, when the request would affect someone else’s privacy, or when we need the information for legal, tax, safety, or fraud reasons.</p>
+</section>
+<section id="section-13">
+  <h2><span class="num">13.</span> Security</h2>
+  <p>We use reasonable administrative, technical, and physical safeguards to protect personal information. No system is completely secure, and we cannot promise that information will never be accessed, lost, or misused. Keep your phone and sign-in codes secure, do not share a code with anyone, and tell us right away if you think someone has used your account.</p>
+</section>
+<section id="section-14">
+  <h2><span class="num">14.</span> Children</h2>
+  <p>The Services are not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child under 13 has given us information, email us and we will delete it. Users under 18 may use the Services only as described in our <a href="/terms.html">Terms of Use</a>.</p>
+</section>
+<section id="section-15">
+  <h2><span class="num">15.</span> State privacy laws</h2>
+  <p>If a state privacy law applies to us and to you, we will honor the rights it gives you. Email us to make a request.</p>
+</section>
+<section id="section-16">
+  <h2><span class="num">16.</span> Privacy disputes</h2>
+  <p>Our <a href="/terms.html">Terms of Use</a> apply to any dispute about privacy or this Policy, including the sections on liability limits and individual arbitration.</p>
+</section>
+<section id="section-17">
+  <h2><span class="num">17.</span> Changes to this Policy</h2>
+  <p>We may update this Policy at any time. We will post the new version here with a new effective date. If a change materially affects how we use information we already have about you, we will tell you by text, by email, or in the app before it takes effect, and ask for your consent where the law requires it.</p>
+</section>
+<section id="section-18">
+  <h2><span class="num">18.</span> Contact</h2>
+  <address>Speedi Delivery LLC<br>140 W Franklin St, Suite 160<br>Chapel Hill, NC 27514<br><a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a></address>
+</section>
+  </div>
+</div>
 </main>
-<footer class="footer"><div><strong>SPEEDI ⚡</strong><span>Chapel Hill, NC</span></div><nav class="footer-links" aria-label="Footer"><a href="support.html">Support &amp; refunds</a><a href="terms.html">Terms</a><a href="accessibility.html">Accessibility</a><a href="applicant-privacy.html">Applicant privacy</a></nav></footer>
-<script src="script.js"></script>
+<footer class="footer">
+  <div class="wrap">
+    <div class="who">
+      <p class="slogan">Every Need. Speed&nbsp;Guaranteed.</p>
+      <address>140 W Franklin St, Suite 160<br>Chapel Hill, NC 27514<br><a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a></address>
+    </div>
+    <nav aria-label="Speedi">
+      <h2>Speedi</h2>
+      <ul>
+        <li><a href="/#products">Shop</a></li>
+        <li><a href="/#prices">Prices</a></li>
+        <li><a href="/#app">Speedi 2.0</a></li>
+        <li><a href="/work.html">Work here</a></li>
+        <li><a href="https://www.instagram.com/speedi.delivery/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Help">
+      <h2>Help</h2>
+      <ul>
+        <li><a href="/support.html">Support &amp; refunds</a></li>
+        <li><a href="/delete-account/">Delete your account</a></li>
+        <li><a href="/accessibility.html">Accessibility</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h2>Legal</h2>
+      <ul>
+        <li><a href="/terms.html">Terms of Use</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/applicant-privacy.html">Applicant privacy</a></li>
+      </ul>
+    </nav>
+    <p class="legal small">© <span data-year>2026</span> Speedi Delivery LLC</p>
+  </div>
+</footer>
+<script src="/script.js"></script>
 </body>
 </html>

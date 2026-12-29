@@ -2,234 +2,411 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Speedi — UNC's #1 Delivery Service</title>
-<meta name="description" content="Everything you need. In your hands. 15 minutes. Speedi delivers college essentials to UNC Chapel Hill, 5pm–2am every day.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<meta name="description" content="Late-night snacks, drinks, and medicine delivered in Chapel Hill in about 10 minutes, for a flat $1.99. Free over $25. Open 5 PM to 2 AM.">
+<link rel="canonical" href="https://www.speedi.delivery/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.speedi.delivery/">
+<meta property="og:title" content="Speedi — UNC's #1 Delivery Service">
+<meta property="og:description" content="Late-night snacks, drinks, and medicine delivered in Chapel Hill in about 10 minutes, for a flat $1.99. Free over $25. Open 5 PM to 2 AM.">
+<meta property="og:image" content="https://www.speedi.delivery/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#F5AE38">
+<link rel="stylesheet" href="/styles.css">
+<script>/* A bike swept the last page away, so this one opens from behind it. See script.js */
+try{if(Date.now()-sessionStorage.sweep<8000)document.documentElement.classList.add("arriving");sessionStorage.removeItem("sweep")}catch{}</script>
 </head>
-<body>
-
-<nav class="nav">
-  <a href="#" class="nav-logo"><img src="logo.jpg" alt="Speedi logo"><span>SPEEDI</span></a>
-  <div class="nav-links">
-    <a href="#how">How it works</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#products">Shop</a>
-    <a href="#contact">Contact</a>
-    <a href="work.html" class="nav-work">Work here</a>
-    <a href="support.html">Support</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Terms</a>
-    <a href="#download" class="btn btn-sm">Get the app</a>
-  </div>
-  <button class="nav-burger" aria-label="Menu">☰</button>
-</nav>
-
-<!-- HERO -->
-<header class="hero">
-  <div class="hero-marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>SNACKS • DRINKS • STUDY FUEL • LATE NIGHT • 5PM–2AM • CHAPEL HILL • </span>
-      <span>SNACKS • DRINKS • STUDY FUEL • LATE NIGHT • 5PM–2AM • CHAPEL HILL • </span>
-    </div>
-  </div>
-  <div class="hero-inner">
-    <div class="hero-copy reveal">
-      <p class="eyebrow">UNC's #1 Delivery Service</p>
-      <h1>Everything you need.<br>In your hands.<br><span class="hl">15 minutes.</span></h1>
-      <p class="hero-sub">Snacks, drinks, and college essentials delivered to your dorm door. Open 5pm–2am, every single day.</p>
-      <div class="hero-cta" id="download">
-        <a class="btn store-btn" href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">
-           iOS — App Store
-        </a>
-        <a class="btn btn-outline store-btn" href="https://play.google.com/store/apps/details?id=com.speedi.delivery" target="_blank" rel="noopener">
-          ▶ Android — Google Play
-        </a>
-      </div>
-      <div class="qr-card" id="qrCard">
-        <img id="qrImg" alt="QR code to download the Speedi app" width="120" height="120" loading="lazy">
-        <div>
-          <strong>Scan to download</strong>
-          <p>Point your phone camera here to grab the app.</p>
-        </div>
-      </div>
-    </div>
-    <div class="hero-stat reveal delay-1">
-      <div class="stat-ring">
-        <svg viewBox="0 0 200 200">
-          <circle class="ring-bg" cx="100" cy="100" r="88"/>
-          <circle class="ring-fg" cx="100" cy="100" r="88"/>
-        </svg>
-        <div class="stat-center">
-          <span class="stat-label">Average delivery</span>
-          <span class="stat-time"><b id="statMin">0</b>:<b id="statSec">00</b></span>
-          <span class="stat-sub">minutes : seconds</span>
-        </div>
-      </div>
-      <p class="stat-caption">Our average order arrives in <strong>8 minutes 47 seconds</strong>. Timed from checkout to your door.</p>
-    </div>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Speedi home"><svg class="mark" viewBox="43 12 109 119" aria-hidden="true"><path d="M55.38 122.5H55.38L120.09 84.21L100.83 78.91L135.83 49.5H135.83L141.49 44.74L149.86 128.5H45.24ZM51.94 120.76 51.93 120.9 51.63 120.76 45.38 126.01 53.64 43.5H138.26L128.12 49.5H128.12L73.89 81.58L92.48 86.69ZM136.65 56.65 113.43 76.16 135.31 82.18 67.17 122.5H143.24ZM116.33 49.5H59.06L52.79 112.2L79.87 89.45L58.67 83.62ZM78.5 37.5V33Q78.5 25.13 84.06 19.56Q89.63 14 97.5 14Q105.37 14 110.94 19.56Q116.5 25.13 116.5 33V37.5H110.5V33Q110.5 27.62 106.69 23.81Q102.88 20 97.5 20Q92.12 20 88.31 23.81Q84.5 27.62 84.5 33V37.5Z"/></svg><svg class="word" viewBox="47 145 101 34.5" aria-hidden="true"><path d="M47.32 170.9V169.02H52.21V171.28Q52.21 174.48 54.9 174.48Q56.22 174.48 56.9 173.71Q57.58 172.93 57.58 171.19Q57.58 169.12 56.64 167.54Q55.7 165.96 53.15 163.75Q49.95 160.92 48.68 158.64Q47.41 156.36 47.41 153.48Q47.41 149.58 49.39 147.43Q51.37 145.29 55.13 145.29Q58.85 145.29 60.76 147.43Q62.67 149.58 62.67 153.58V154.94H57.77V153.25Q57.77 151.55 57.11 150.78Q56.45 150 55.18 150Q52.59 150 52.59 153.15Q52.59 154.94 53.56 156.5Q54.52 158.05 57.06 160.26Q60.31 163.09 61.54 165.4Q62.76 167.7 62.76 170.81Q62.76 174.86 60.76 177.03Q58.76 179.19 54.94 179.19Q51.18 179.19 49.25 177.05Q47.32 174.91 47.32 170.9ZM66.9 145.76H74.53Q78.39 145.76 80.32 147.83Q82.25 149.91 82.25 153.91V157.16Q82.25 161.16 80.32 163.23Q78.39 165.3 74.53 165.3H72.08V178.72H66.9ZM74.53 160.59Q75.8 160.59 76.44 159.89Q77.07 159.18 77.07 157.49V153.58Q77.07 151.88 76.44 151.18Q75.8 150.47 74.53 150.47H72.08V160.59ZM86.25 145.76H100.38V150.47H91.43V159.18H98.54V163.89H91.43V174.01H100.38V178.72H86.25ZM104.52 145.76H118.64V150.47H109.7V159.18H116.81V163.89H109.7V174.01H118.64V178.72H104.52ZM122.79 145.76H130.7Q134.56 145.76 136.49 147.83Q138.42 149.91 138.42 153.91V170.57Q138.42 174.58 136.49 176.65Q134.56 178.72 130.7 178.72H122.79ZM130.6 174.01Q131.87 174.01 132.56 173.26Q133.24 172.51 133.24 170.81V153.67Q133.24 151.98 132.56 151.22Q131.87 150.47 130.6 150.47H127.97V174.01ZM142.61 145.76H147.79V178.72H142.61Z"/></svg></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="#products">Shop</a>
+      <a href="#prices">Prices</a>
+      <a href="#app">Speedi 2.0</a>
+      <a href="/support.html">Support</a>
+      <a href="/work.html">Work here</a>
+      <a class="btn" href="/app/" data-app>Get the app</a>
+    </nav>
   </div>
 </header>
+<main id="main">
+<!-- HERO: tap anywhere and a bike brings a real item to that spot -->
+<section class="hero" id="top">
+  <div class="sky" id="sky"></div>
+  <div class="wrap top">
+    <h1>Eve<span class="kr">r</span>y Need. <br>Speed <br class="tall">Guaranteed.</h1>
+    <p class="pitch">Late-night snacks, drinks, and medicine in Chapel Hill. <b>About 10 minutes, for a flat $1.99.</b></p>
+  </div>
+  <button class="send" id="send" type="button">Tap anywhere. A bike brings it.</button>
+  <div class="street" aria-hidden="true">
+    <svg class="skyline" viewBox="0 0 1600 318" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#E39A22">
+  <path d="M0 318V214H70V182H150V230H214V196H430V318z"/>
+  <path d="M418 318V206H520V176H560V206H640V318z"/>
+  <path d="M690 318V150H800V318z"/><path d="M712 150V128H746V150z"/>
+  <path d="M836 318V214L900 172 964 214V318zM980 318V188H1090V318zM1090 318V222H1180V318z"/>
+  <path d="M1196 318V160H1290V190H1392V318zM1392 318V226H1480V174H1600V318z"/>
+  <circle cx="596" cy="222" r="38"/><path d="M592 222h8v96h-8z"/><circle cx="664" cy="246" r="30"/><path d="M660 246h8v72h-8z"/><circle cx="812" cy="230" r="34"/><path d="M808 230h8v88h-8z"/><circle cx="1010" cy="214" r="40"/><path d="M1006 214h8v104h-8z"/><circle cx="1080" cy="252" r="28"/><path d="M1076 252h8v66h-8z"/><circle cx="1150" cy="226" r="36"/><path d="M1146 226h8v92h-8z"/>
+</g></svg>
+    <svg class="shop-front" viewBox="0 0 356 306" aria-hidden="true">
+  <path d="M10 306V34H346V306z" fill="#fff" stroke="#0D0D0D" stroke-width="7"/>
+  <path d="M6.5 14H349.5V118H6.5z" fill="#0D0D0D"/>
+  <path transform="translate(46 32) scale(.5)" d="M55.38 122.5H55.38L120.09 84.21L100.83 78.91L135.83 49.5H135.83L141.49 44.74L149.86 128.5H45.24ZM51.94 120.76 51.93 120.9 51.63 120.76 45.38 126.01 53.64 43.5H138.26L128.12 49.5H128.12L73.89 81.58L92.48 86.69ZM136.65 56.65 113.43 76.16 135.31 82.18 67.17 122.5H143.24ZM116.33 49.5H59.06L52.79 112.2L79.87 89.45L58.67 83.62ZM78.5 37.5V33Q78.5 25.13 84.06 19.56Q89.63 14 97.5 14Q105.37 14 110.94 19.56Q116.5 25.13 116.5 33V37.5H110.5V33Q110.5 27.62 106.69 23.81Q102.88 20 97.5 20Q92.12 20 88.31 23.81Q84.5 27.62 84.5 33V37.5Z" fill="#F5AE38"/>
+  <path transform="translate(66 -166.5) scale(1.45)" d="M47.32 170.9V169.02H52.21V171.28Q52.21 174.48 54.9 174.48Q56.22 174.48 56.9 173.71Q57.58 172.93 57.58 171.19Q57.58 169.12 56.64 167.54Q55.7 165.96 53.15 163.75Q49.95 160.92 48.68 158.64Q47.41 156.36 47.41 153.48Q47.41 149.58 49.39 147.43Q51.37 145.29 55.13 145.29Q58.85 145.29 60.76 147.43Q62.67 149.58 62.67 153.58V154.94H57.77V153.25Q57.77 151.55 57.11 150.78Q56.45 150 55.18 150Q52.59 150 52.59 153.15Q52.59 154.94 53.56 156.5Q54.52 158.05 57.06 160.26Q60.31 163.09 61.54 165.4Q62.76 167.7 62.76 170.81Q62.76 174.86 60.76 177.03Q58.76 179.19 54.94 179.19Q51.18 179.19 49.25 177.05Q47.32 174.91 47.32 170.9ZM66.9 145.76H74.53Q78.39 145.76 80.32 147.83Q82.25 149.91 82.25 153.91V157.16Q82.25 161.16 80.32 163.23Q78.39 165.3 74.53 165.3H72.08V178.72H66.9ZM74.53 160.59Q75.8 160.59 76.44 159.89Q77.07 159.18 77.07 157.49V153.58Q77.07 151.88 76.44 151.18Q75.8 150.47 74.53 150.47H72.08V160.59ZM86.25 145.76H100.38V150.47H91.43V159.18H98.54V163.89H91.43V174.01H100.38V178.72H86.25ZM104.52 145.76H118.64V150.47H109.7V159.18H116.81V163.89H109.7V174.01H118.64V178.72H104.52ZM122.79 145.76H130.7Q134.56 145.76 136.49 147.83Q138.42 149.91 138.42 153.91V170.57Q138.42 174.58 136.49 176.65Q134.56 178.72 130.7 178.72H122.79ZM130.6 174.01Q131.87 174.01 132.56 173.26Q133.24 172.51 133.24 170.81V153.67Q133.24 151.98 132.56 151.22Q131.87 150.47 130.6 150.47H127.97V174.01ZM142.61 145.76H147.79V178.72H142.61Z" fill="#F5AE38"/>
+  <path d="M30 150H216V290H30z" fill="#0D0D0D"/>
+  <path d="M38 217H208M38 265H208" stroke="#fff" stroke-width="5"/>
+  <path d="M44 188h12v26h-12z" fill="#fff"/><path d="M65 196h16v18h-16z" fill="#F5AE38"/><path d="M90 184h10v30h-10z" fill="#fff"/><path d="M109 192h14v22h-14z" fill="#F5AE38"/><path d="M132 186h12v28h-12z" fill="#fff"/><path d="M153 198h18v16h-18z" fill="#F5AE38"/><path d="M180 184h10v30h-10z" fill="#F5AE38"/><path d="M44 242h18v20h-18z" fill="#fff"/><path d="M71 232h10v30h-10z" fill="#fff"/><path d="M90 238h14v24h-14z" fill="#fff"/><path d="M113 234h12v28h-12z" fill="#fff"/><path d="M134 244h16v18h-16z" fill="#F5AE38"/><path d="M159 232h12v30h-12z" fill="#fff"/><path d="M180 240h14v22h-14z" fill="#F5AE38"/>
+  <path d="M242 306V156H322V306z" fill="#0D0D0D"/><path d="M254 168H310V270H254z" fill="#FFD98C"/><path d="M302 232V252" stroke="#0D0D0D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M10.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#F5AE38" stroke="#0D0D0D" stroke-width="5"/><path d="M38.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#fff" stroke="#0D0D0D" stroke-width="5"/><path d="M66.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#F5AE38" stroke="#0D0D0D" stroke-width="5"/><path d="M94.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#fff" stroke="#0D0D0D" stroke-width="5"/><path d="M122.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#F5AE38" stroke="#0D0D0D" stroke-width="5"/><path d="M150.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#fff" stroke="#0D0D0D" stroke-width="5"/><path d="M178.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#F5AE38" stroke="#0D0D0D" stroke-width="5"/><path d="M206.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#fff" stroke="#0D0D0D" stroke-width="5"/><path d="M234.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#F5AE38" stroke="#0D0D0D" stroke-width="5"/><path d="M262.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#fff" stroke="#0D0D0D" stroke-width="5"/><path d="M290.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#F5AE38" stroke="#0D0D0D" stroke-width="5"/><path d="M318.0 118h28.0v14a14.0 14.0 0 0 1-28.0 0z" fill="#fff" stroke="#0D0D0D" stroke-width="5"/>
+</svg>
+    <svg class="dorm" viewBox="0 0 280 306" aria-hidden="true">
+  <path d="M204 40V4H228V40z" fill="#fff" stroke="#0D0D0D" stroke-width="7"/>
+  <path d="M4 72 40 22H240L276 72z" fill="#0D0D0D"/>
+  <path d="M14 306V72H260V306z" fill="#fff" stroke="#0D0D0D" stroke-width="7"/>
+  <g fill="#0D0D0D"><path d="M30 92h34v36h-34z"/><path d="M90 92h34v36h-34z"/><path d="M150 92h34v36h-34z"/><path d="M210 92h34v36h-34z"/><path d="M30 148h34v36h-34z"/><path d="M90 148h34v36h-34z"/><path class="lamp-on" d="M150 148h34v36h-34z"/><path d="M210 148h34v36h-34z"/><path d="M30 204h34v36h-34z"/><path d="M210 204h34v36h-34z"/><path d="M30 260h34v30h-34zM210 260h34v30h-34z"/></g>
+  <path d="M100 306V250a37 32 0 0 1 74 0V306z" fill="#F5AE38" stroke="#0D0D0D" stroke-width="7"/><path d="M137 220V306" stroke="#0D0D0D" stroke-width="6"/>
+  <g class="dropped"><path d="M70 306 74 266H102L106 306z" fill="#F5AE38"/><path transform="translate(48.5 246) scale(.4 .466)" d="M55.38 122.5H55.38L120.09 84.21L100.83 78.91L135.83 49.5H135.83L141.49 44.74L149.86 128.5H45.24ZM51.94 120.76 51.93 120.9 51.63 120.76 45.38 126.01 53.64 43.5H138.26L128.12 49.5H128.12L73.89 81.58L92.48 86.69ZM136.65 56.65 113.43 76.16 135.31 82.18 67.17 122.5H143.24ZM116.33 49.5H59.06L52.79 112.2L79.87 89.45L58.67 83.62ZM78.5 37.5V33Q78.5 25.13 84.06 19.56Q89.63 14 97.5 14Q105.37 14 110.94 19.56Q116.5 25.13 116.5 33V37.5H110.5V33Q110.5 27.62 106.69 23.81Q102.88 20 97.5 20Q92.12 20 88.31 23.81Q84.5 27.62 84.5 33V37.5Z" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="3"/></g>
+</svg>
+  </div>
+</section>
 
-<!-- TIMELINE -->
-<section class="section timeline-section" id="how">
-  <h2 class="reveal">Placed → Delivered.<br><span class="hl">Watch it happen.</span></h2>
-  <p class="section-sub reveal">Drag the slider or hit play to see how fast an order moves.</p>
-
-  <div class="timeline reveal">
-    <div class="tl-track">
-      <div class="tl-progress" id="tlProgress"></div>
-      <div class="tl-rider" id="tlRider">🛵</div>
-      <div class="tl-stop" style="--pos:0%"   data-min="0">
-        <div class="tl-dot"></div><span class="tl-time">0 min</span><span class="tl-name">Placed</span>
+<!-- SHELVES -->
+<section class="band night" id="products">
+  <div class="wrap">
+    <h2>What do you need?</h2>
+    <p class="lead">A few of the 500+ things in our store. Tap to add them, or have us pack a bag for tonight.</p>
+    <div class="nights" role="group" aria-label="Pack a bag for tonight">
+      <button type="button" data-night="due" aria-pressed="false">Paper due 11:59</button><button type="button" data-night="sick" aria-pressed="false">Sick</button><button type="button" data-night="movie" aria-pressed="false">Movie night</button>
+    </div>
+    <div class="packed" id="packed" aria-hidden="true"><div><ul id="packedItems"></ul><p id="packedText"></p><a class="btn yellow" href="#phone">See your bag</a></div></div>
+    <div class="shelves">
+      <div class="group">
+        <h3>Hungry</h3>
+        <ul>
+          <li class="item" data-id="95">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/95.webp" alt="" width="298" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Chicken Cup Noodles" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Chicken Cup Noodles, 2.25 oz, $0.99">+</button></div></div>
+            <p class="label"><b>$0.99</b><span>Chicken Cup Noodles</span><small>2.25 oz</small></p>
+          </li>
+          <li class="item" data-id="157">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/157.webp" alt="" width="301" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Uncrustables PB&amp;J" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Uncrustables PB&amp;J, 2.4 oz, $1.99">+</button></div></div>
+            <p class="label"><b>$1.99</b><span>Uncrustables PB&amp;J</span><small>2.4 oz</small></p>
+          </li>
+          <li class="item" data-id="1738">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/1738.webp" alt="" width="245" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Famous Amos" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Famous Amos, 2 oz, $1.99">+</button></div></div>
+            <p class="label"><b>$1.99</b><span>Famous Amos</span><small>2 oz</small></p>
+          </li>
+          <li class="item" data-id="1058">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/1058.webp" alt="" width="258" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Sour Patch Kids" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Sour Patch Kids, 3.6 oz, $2.99">+</button></div></div>
+            <p class="label"><b>$2.99</b><span>Sour Patch Kids</span><small>3.6 oz</small></p>
+          </li>
+        </ul>
       </div>
-      <div class="tl-stop" style="--pos:20%"  data-min="1">
-        <div class="tl-dot"></div><span class="tl-time">1 min</span><span class="tl-name">Packed</span>
+      <div class="group">
+        <h3>Thirsty</h3>
+        <ul>
+          <li class="item" data-id="1066">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/1066.webp" alt="" width="189" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Cheerwine" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Cheerwine, 12 fl oz, $0.99">+</button></div></div>
+            <p class="label"><b>$0.99</b><span>Cheerwine</span><small>12 fl oz</small></p>
+          </li>
+          <li class="item" data-id="1248">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/1248.webp" alt="" width="189" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Dr Pepper" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Dr Pepper, 12 fl oz, $0.99">+</button></div></div>
+            <p class="label"><b>$0.99</b><span>Dr Pepper</span><small>12 fl oz</small></p>
+          </li>
+          <li class="item" data-id="42">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/42.webp" alt="" width="135" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Red Bull" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Red Bull, 8.4 fl oz, $2.99">+</button></div></div>
+            <p class="label"><b>$2.99</b><span>Red Bull</span><small>8.4 fl oz</small></p>
+          </li>
+          <li class="item" data-id="1224">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/1224.webp" alt="" width="152" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Gatorade Fruit Punch" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Gatorade Fruit Punch, 20 fl oz, $1.99">+</button></div></div>
+            <p class="label"><b>$1.99</b><span>Gatorade Fruit Punch</span><small>20 fl oz</small></p>
+          </li>
+        </ul>
       </div>
-      <div class="tl-stop" style="--pos:45%"  data-min="2">
-        <div class="tl-dot"></div><span class="tl-time">2 min</span><span class="tl-name">On its way</span>
+      <div class="group">
+        <h3>Sick</h3>
+        <ul>
+          <li class="item" data-id="230">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/230.webp" alt="" width="304" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Advil" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Advil, 2 Tablets, $0.99">+</button></div></div>
+            <p class="label"><b>$0.99</b><span>Advil</span><small>2 Tablets</small></p>
+          </li>
+          <li class="item" data-id="205">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/205.webp" alt="" width="348" height="347" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one DayQuil Severe" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add DayQuil Severe, 2 Capsules, $2.49">+</button></div></div>
+            <p class="label"><b>$2.49</b><span>DayQuil Severe</span><small>2 Capsules</small></p>
+          </li>
+          <li class="item" data-id="1256">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/1256.webp" alt="" width="250" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Claritin 24 hour" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Claritin 24 hour, 1 tablet, $2.49">+</button></div></div>
+            <p class="label"><b>$2.49</b><span>Claritin 24 hour</span><small>1 tablet</small></p>
+          </li>
+          <li class="item" data-id="1043">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/1043.webp" alt="" width="100" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Liquid IV Lemon Lime" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Liquid IV Lemon Lime, 1 packet, $1.99">+</button></div></div>
+            <p class="label"><b>$1.99</b><span>Liquid IV Lemon Lime</span><small>1 packet</small></p>
+          </li>
+        </ul>
       </div>
-      <div class="tl-stop" style="--pos:100%" data-min="10">
-        <div class="tl-dot"></div><span class="tl-time">5–15 min</span><span class="tl-name">Delivered</span>
+      <div class="group">
+        <h3>Out of everything</h3>
+        <ul>
+          <li class="item" data-id="54">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/54.webp" alt="" width="260" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Tide Pods" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Tide Pods, 39 Pods, $12.99">+</button></div></div>
+            <p class="label"><b>$12.99</b><span>Tide Pods</span><small>39 Pods</small></p>
+          </li>
+          <li class="item" data-id="220">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/220.webp" alt="" width="348" height="321" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one iPhone charger" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add iPhone charger, 12 ft, Lightning, $8.99">+</button></div></div>
+            <p class="label"><b>$8.99</b><span>iPhone charger</span><small>12 ft, Lightning</small></p>
+          </li>
+          <li class="item" data-id="1153">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/1153.webp" alt="" width="348" height="92" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Colgate toothpaste" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Colgate toothpaste, 1 tube (2.5 oz), $3.99">+</button></div></div>
+            <p class="label"><b>$3.99</b><span>Colgate toothpaste</span><small>1 tube (2.5 oz)</small></p>
+          </li>
+          <li class="item" data-id="1259">
+            <div class="pic"><button class="add" type="button" tabindex="-1" aria-hidden="true"><img src="/assets/p/1259.webp" alt="" width="327" height="348" loading="lazy" decoding="async"></button>
+              <div class="ctl"><button class="less" type="button" aria-label="Remove one Tampax Super" hidden>&minus;</button><span class="n" hidden>0</span><button class="more" type="button" aria-label="Add Tampax Super, 10 tampons, $5.99">+</button></div></div>
+            <p class="label"><b>$5.99</b><span>Tampax Super</span><small>10 tampons</small></p>
+          </li>
+        </ul>
       </div>
     </div>
-    <div class="tl-controls">
-      <button class="btn btn-sm" id="tlPlay">▶ Play order</button>
-      <input type="range" id="tlSlider" min="0" max="100" value="0" aria-label="Order progress">
-      <span class="tl-status" id="tlStatus">Order placed ✅</span>
+    <p class="small">Prices from October 2026. The app has today's prices and everything else we carry.</p>
+  </div>
+</section>
+
+<!-- THE ORDER: the visitor's own bag, in the app and on a receipt -->
+<section class="band flat" id="prices">
+  <div class="wrap">
+    <div class="flat-top">
+      <h2><span class="sr">Chapel Hill isn't flat. Our fee is.</span>
+        <svg viewBox="0 0 1000 508" aria-hidden="true" focusable="false">
+          <path fill="#F5AE38" d="M0 256C200 256 300 142 500 136S800 256 1000 256V264H0z"/>
+          <path id="ridge" fill="none" d="M4 236C200 236 300 122 500 116S800 236 1000 236"/>
+          <text class="t1"><textPath href="#ridge" startOffset="0">Chapel Hill isn't flat.</textPath></text>
+          <path stroke="#0D0D0D" stroke-width="12" d="M0 264H1000"/>
+          <text class="t2" x="-5" y="500">Our fee is.</text>
+        </svg></h2>
+      <div class="flat-price">
+        <p class="big">$1.99</p>
+        <p class="lead"><b>To your door, whether it's one can or a whole movie night.</b> Go over $25 and it's free. No service fee, no order minimum, no membership.</p>
+      </div>
+    </div>
+    <table class="vs">
+      <caption>$15 of snacks, delivered</caption>
+      <thead><tr><td></td><th scope="col">Speedi</th><th scope="col">DoorDash</th><th scope="col">Uber Eats</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Snacks</th><td><b>$15</b></td><td><b>$15</b></td><td><b>$15</b></td></tr>
+        <tr><th scope="row">Delivery</th><td><b>$1.99</b></td><td><b><small>About</small> $5</b></td><td><b><small>About</small> $4</b></td></tr>
+        <tr><th scope="row">Service fee</th><td><b>$0</b></td><td><b><small>About</small> $2</b></td><td><b><small>About</small> $5</b></td></tr>
+        <tr class="sum"><th scope="row">You pay<span>before tax and tip</span></th><td><b>$16.99</b>Flat $1.99 delivery</td><td><b><small>About</small> $22</b>About $5 more</td><td><b><small>About</small> $24</b>About $7 more</td></tr>
+      </tbody>
+    </table>
+    <p class="small src">DoorDash and Uber Eats totals are our estimates, without a membership or promotions and with the same item prices. We used the middle of the fee ranges they publish: DoorDash <a href="https://merchants.doordash.com/en-us/blog/which-delivery-service-is-best-for-restaurants" target="_blank" rel="noopener">delivery, $2 to $8</a>, and its service fee for Chapel Hill stores; Uber Eats <a href="https://www.uber.com/us/en/blog/grocery-delivery-cost/" target="_blank" rel="noopener">delivery, up to $7.99, and service, $2.85 to $7.75</a>. Your total can be lower or higher. Checked December 28, 2026.</p>
+  </div>
+</section>
+
+<section class="band order" id="order">
+  <div class="wrap">
+    <div class="say">
+      <h2>A $6 snack shouldn't come with a page of fees.</h2>
+      <p class="lead">Delivery is a flat $1.99, and free over $25. Try it with your own bag.</p>
+      <fieldset class="ways">
+        <legend>How are you ordering?<span aria-hidden="true">Delivery</span></legend>
+        <label><input type="radio" name="way" value="me" checked><span>Just me</span><b data-fee="me">$1.99</b></label>
+        <label><input type="radio" name="way" value="first"><span>My first order</span><b data-fee="first">$1.99</b></label>
+        <label><input type="radio" name="way" value="friends"><span>With 3 friends</span><b data-fee="friends">$0.50 each</b></label>
+        <label><input type="radio" name="way" value="plus"><span>With Speedi+</span><b data-fee="plus">Free</b></label>
+      </fieldset>
+      <p class="note" id="note" aria-live="polite">Delivery is a flat $1.99, and free once your bag reaches $25.</p>
+    </div>
+    <div class="phone" id="phone"><div class="screen" id="screen"><h3>Cart</h3><p>Add something from the shelves and it shows up here.</p></div></div>
+    <div class="paper">
+      <div class="slip" id="slip">
+        <h3>Speedi</h3>
+        <p class="at">140 W Franklin St, Chapel Hill</p>
+        <dl><div class="fee"><dt>Delivery</dt><dd>$1.99</dd></div><div class="fee"><dt>Service fee</dt><dd>$0.00</dd></div></dl>
+      </div>
+      <div class="acts"><button class="btn" id="share" type="button" hidden>Text it to the group chat</button><button class="plain-btn" id="empty" type="button" hidden>Empty the bag</button></div>
     </div>
   </div>
 </section>
 
-<!-- PRICING -->
-<section class="section dark" id="pricing">
-  <h2 class="reveal">Stop paying <span class="strike">$15 in fees</span><br><span class="hl">for a $6 snack.</span></h2>
-  <p class="section-sub reveal">Same order, three apps. You do the math.</p>
+<!-- SPEEDI 2.0: Bill's real app screens -->
+<section class="band two-oh" id="app">
+  <div class="wrap">
+    <h2>Meet Speedi 2.0.</h2>
+    <p class="lead">New app. Same store, same bikes.</p>
+    <ul class="trio">
+      <li><h3>Know when to put pants on.</h3><p>Follow your order from packing to your door, with a countdown once it's on the way.</p><div class="shot"><img src="/assets/app-home.webp" alt="Speedi 2.0 home screen with a live order at the top" width="656" height="1359" loading="lazy" decoding="async"></div></li>
+      <li><h3>One cart. Nobody owes anybody.</h3><p>Order with friends. Everyone pays for their own stuff and splits the delivery fee, or one generous friend pays for it all.</p><div class="shot"><img src="/assets/app-cart.webp" alt="Speedi 2.0 cart with an Order with friends button and $9.05 to free delivery" width="656" height="1359" loading="lazy" decoding="async"></div></li>
+      <li><h3>300 points is a free delivery.</h3><p>You earn points on what we deliver. About $30 of snacks gets you one, to use on an order of $15 or more.</p><div class="shot"><img src="/assets/app-rewards.webp" alt="Speedi 2.0 rewards screen with points and a weekly challenge" width="656" height="1359" loading="lazy" decoding="async"></div></li>
+    </ul>
+  </div>
+</section>
 
-  <div class="price-grid">
-    <div class="price-card speedi-card reveal">
-      <span class="badge">Best value</span>
-      <h3>Speedi <em>⚡</em></h3>
-      <ul>
-        <li><span>Delivery fee</span><strong>$1.99</strong></li>
-        <li><span>Service fee</span><strong>$0</strong></li>
-        <li><span>Markups</span><strong>$0</strong></li>
-        <li><span>Tip pressure</span><strong>None</strong></li>
-        <li><span>Avg. wait</span><strong>8m 47s</strong></li>
+<!-- RIDERS -->
+<section class="night gig" id="ride">
+  <div class="wrap">
+    <div class="gig-copy">
+      <h2>30,000+ orders since 2023.</h2>
+      <p class="lead">7,000+ customers in Chapel Hill. Our riders are students, and 100% of tips go to them.</p>
+      <a class="btn yellow" href="/work.html">Ride for Speedi</a>
+    </div>
+    <div class="scene"><div class="beam"></div><div class="rider"></div></div>
+  </div>
+</section>
+
+<!-- QUESTIONS AND CONTACT -->
+<section class="band" id="questions">
+  <div class="wrap two">
+    <div>
+      <h2>Before you order.</h2>
+      <div class="faq">
+        <details open>
+          <summary><h3>Who delivers late at night in Chapel Hill?</h3></summary>
+          <p>Speedi does, from 5 PM to 2 AM, from its own store at 140 W Franklin St. Hours change over university breaks, and the app shows the current ones.</p>
+        </details>
+        <details>
+          <summary><h3>How much is delivery?</h3></summary>
+          <p>Speedi delivery is a flat $1.99, and free over $25, with no service fee and no order minimum. A new customer's first delivery is free on an order of $10 or more.</p>
+        </details>
+        <details>
+          <summary><h3>How is Speedi different from DoorDash and Uber Eats?</h3></summary>
+          <p>Speedi delivers from its own store in Chapel Hill for a flat $1.99, or free over $25, with no service fee. On DoorDash and Uber Eats, delivery and service fees change with the store and the order.</p>
+        </details>
+        <details>
+          <summary><h3>How long does it take?</h3></summary>
+          <p>About 10 minutes. Orders are packed at Speedi's own store, go out by bike, and can be tracked live in the app.</p>
+        </details>
+        <details>
+          <summary><h3>Where does Speedi deliver?</h3></summary>
+          <p>Speedi delivers in Chapel Hill, NC, to UNC students and people living nearby.</p>
+        </details>
+        <details>
+          <summary><h3>What can I get, and is there medicine?</h3></summary>
+          <p>Snacks, drinks, ice cream, candy, frozen food, and dorm essentials. There is medicine too, such as Advil, DayQuil, NyQuil, and Claritin.</p>
+        </details>
+        <details>
+          <summary><h3>Can I order with friends?</h3></summary>
+          <p>Yes. Start a group cart in the Speedi app: one cart, one delivery. The host pays for everyone, or everyone pays for their own items and splits the delivery fee evenly.</p>
+        </details>
+        <details>
+          <summary><h3>What is Speedi+?</h3></summary>
+          <p>Speedi+ is free delivery on every order, plus member prices and priority packing. It's free for 7 days, then $5.99 a month, and renews until you cancel.</p>
+        </details>
+      </div>
+    </div>
+    <div id="contact">
+      <h2>Say hey.</h2>
+      <ul class="facts">
+        <li><b>Store</b>140 W Franklin St, Suite 160, Chapel Hill, NC 27514</li>
+        <li><b>Email</b><a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a></li>
+        <li><b>Instagram</b><a href="https://www.instagram.com/speedi.delivery/" target="_blank" rel="noopener">@speedi.delivery</a></li>
+        <li><b>Problem with an order?</b>Open the order in the app and tap "Help with this order".</li>
       </ul>
-      <div class="price-total"><span>Total fees</span><strong data-count="1.99" data-prefix="$">$0</strong></div>
+      <details class="write">
+        <summary>Write us a message</summary>
+        <form class="form" id="contactForm" novalidate>
+          <label>Name<input type="text" id="cName" name="name" autocomplete="name" required placeholder="Your name"></label>
+          <label>Email<input type="email" id="cEmail" name="email" autocomplete="email" required placeholder="you@email.com"></label>
+          <label>Message<textarea id="cMessage" name="message" rows="4" required placeholder="A question, an idea, or a snack we should carry"></textarea></label>
+          <button class="btn" type="submit">Send message</button>
+          <p class="form-note" role="status" data-sent="Thanks! We'll get back to you soon."></p>
+        </form>
+      </details>
     </div>
-    <div class="price-card reveal delay-1">
-      <h3>DoorDash</h3>
-      <ul>
-        <li><span>Delivery fee</span><strong>$3.99–$5.99</strong></li>
-        <li><span>Service fee</span><strong>~15% (~$2.50)</strong></li>
-        <li><span>Markups</span><strong>10–20% items</strong></li>
-        <li><span>Expected tip</span><strong>$3–$5</strong></li>
-        <li><span>Avg. wait</span><strong>35–45 min</strong></li>
-      </ul>
-      <div class="price-total"><span>Total fees</span><strong data-count="12.50" data-prefix="~$">$0</strong></div>
-    </div>
-    <div class="price-card reveal delay-2">
-      <h3>Gopuff</h3>
-      <ul>
-        <li><span>Delivery fee</span><strong>$3.95</strong></li>
-        <li><span>Service fee</span><strong>$3.49 small-order</strong></li>
-        <li><span>Markups</span><strong>Priced-up items</strong></li>
-        <li><span>Expected tip</span><strong>$2–$4</strong></li>
-        <li><span>Avg. wait</span><strong>25–40 min</strong></li>
-      </ul>
-      <div class="price-total"><span>Total fees</span><strong data-count="10.40" data-prefix="~$">$0</strong></div>
-    </div>
-  </div>
-  <p class="fine-print reveal">Competitor figures are typical estimates for a small late-night order in Chapel Hill and vary by order.</p>
-</section>
-
-<!-- CATEGORIES -->
-<section class="section" id="products">
-  <h2 class="reveal">Shop by <span class="hl">category.</span></h2>
-  <p class="section-sub reveal">Everything below is in the app, a tap away.</p>
-  <div class="product-grid">
-    <a class="product reveal" href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">
-      <img class="product-img" src="https://img.speedi.delivery/products_image/1698552217_2037862506.png" alt="Snacks" loading="lazy"><h4>Snacks</h4><span class="product-cta">Shop in app →</span>
-    </a>
-    <a class="product reveal delay-1" href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">
-      <img class="product-img" src="https://img.speedi.delivery/products_image/1694704244_1755274725.png" alt="Beverages" loading="lazy"><h4>Beverages</h4><span class="product-cta">Shop in app →</span>
-    </a>
-    <a class="product reveal delay-2" href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">
-      <img class="product-img" src="https://img.speedi.delivery/products_image/1699316075_1210441958.png" alt="Candy and gummies" loading="lazy"><h4>Candy & Gummies</h4><span class="product-cta">Shop in app →</span>
-    </a>
-    <a class="product reveal delay-3" href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">
-      <img class="product-img" src="https://img.speedi.delivery/products_image/1695677999_299898006.png" alt="Hygiene and medicine" loading="lazy"><h4>Hygiene & Medicine</h4><span class="product-cta">Shop in app →</span>
-    </a>
-    <a class="product reveal delay-1" href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">
-      <img class="product-img" src="https://img.speedi.delivery/products_image/1732416618_879459244.png" alt="Dorm essentials" loading="lazy"><h4>Dorm Essentials</h4><span class="product-cta">Shop in app →</span>
-    </a>
-  </div>
-  <div class="cat-chips reveal">
-    <a href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">Ice Cream</a>
-    <a href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">Chips</a>
-    <a href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">Soda</a>
-    <a href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">Caffeine</a>
-    <a href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">Chocolate</a>
-    <a href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">Health / Protein</a>
-    <a href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">Frozen Food</a>
-    <a href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">Cereal</a>
-  </div>
-  <div class="center reveal">
-    <a class="btn" href="https://apps.apple.com/us/app/speedi-delivery/id6468661813" target="_blank" rel="noopener">Browse everything in the app</a>
   </div>
 </section>
 
-<!-- WORK BANNER -->
-<section class="work-banner">
-  <div class="reveal">
-    <h2>Ride for Speedi. <span class="hl">Get paid fast.</span></h2>
-    <p>Work only when you want. Payouts that don't make you wait.</p>
-  </div>
-  <a href="work.html" class="btn btn-dark reveal delay-1">See open gigs →</a>
-</section>
-
-<!-- CONTACT -->
-<section class="section dark" id="contact">
-  <div class="contact-wrap">
-    <div class="reveal">
-      <h2>Say <span class="hl">hey.</span></h2>
-      <p class="section-sub">Questions, feedback, partnership ideas — we read everything.</p>
-      <ul class="contact-info">
-          <li>📍 140 W Franklin St, Unit 160, Chapel Hill, NC 27514</li>
-        <li>✉️ contact@speedi.delivery</li>
-        <li>🕐 Open 5pm–2am, every day</li>
-        <li>📸 <a href="https://www.instagram.com/speedi.delivery/" target="_blank" rel="noopener">@speedi.delivery</a></li>
-      </ul>
+<!-- DOWNLOAD -->
+<section class="band last" id="download">
+  <div class="wrap">
+    <div>
+      <h2>Download now. Be&nbsp;hungry later.</h2>
+      <p class="lead">Your first delivery is free on an order of $10 or more.</p>
+      <div class="cta">
+        <a class="btn ios" href="https://apps.apple.com/us/app/speedi-delivery/id6468661813?ppid=5ef2ade9-41c3-4c90-be44-4b4346b1c730" target="_blank" rel="noopener">iPhone app</a>
+        <a class="btn line android" href="https://play.google.com/store/apps/details?id=com.speedi.delivery" target="_blank" rel="noopener">Android app</a>
+      </div>
+      <p class="heels">Proudly run by Tar Heels.</p>
     </div>
-    <form class="form reveal delay-1" id="contactForm" novalidate>
-      <label>Name<input type="text" name="name" required placeholder="Rameses the Ram"></label>
-      <label>Email<input type="email" name="email" required placeholder="you@unc.edu"></label>
-      <label>Message<textarea name="message" rows="4" required placeholder="What's up?"></textarea></label>
-      <button class="btn" type="submit">Send message</button>
-      <p class="form-privacy">By sending this form, you agree that Speedi may use your information to respond to you. Read our <a href="privacy.html">Privacy Policy</a>.</p>
-      <p class="form-note" hidden>Thanks! We'll get back to you fast. ⚡</p>
-    </form>
+    <img class="qr" src="/assets/app-qr.svg" alt="QR code to get the Speedi app" width="190" height="190" loading="lazy">
   </div>
 </section>
 
+<!-- THE ROAD: pinned to the bottom of the screen. The bike's distance to the door is your distance to free delivery. -->
+<div class="road" id="road">
+  <div class="rider loaded"></div>
+  <div class="mini" aria-hidden="true"><svg class="tiny" style="overflow:visible" viewBox="0 0 280 306" aria-hidden="true">
+  <path d="M204 22V0H230V22H242L280 74H264V306H10V74H0L38 22z" fill="#0D0D0D" stroke="#fff" stroke-width="22" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M4 72 40 22H240L276 72z" fill="#0D0D0D"/>
+  <path d="M14 306V72H260V306z" fill="#fff" stroke="#0D0D0D" stroke-width="7"/>
+  <g fill="#0D0D0D"><path d="M30 92h34v36h-34z"/><path d="M90 92h34v36h-34z"/><path d="M150 92h34v36h-34z"/><path d="M210 92h34v36h-34z"/><path d="M30 148h34v36h-34z"/><path d="M90 148h34v36h-34z"/><path class="lamp-on" d="M150 148h34v36h-34z"/><path d="M210 148h34v36h-34z"/><path d="M30 204h34v36h-34z"/><path d="M210 204h34v36h-34z"/><path d="M30 260h34v30h-34zM210 260h34v30h-34z"/></g>
+  <path d="M100 306V250a37 32 0 0 1 74 0V306z" fill="#F5AE38" stroke="#0D0D0D" stroke-width="7"/><path d="M137 220V306" stroke="#0D0D0D" stroke-width="6"/>
+  <g class="dropped"><path d="M70 306 74 266H102L106 306z" fill="#F5AE38"/><path transform="translate(48.5 246) scale(.4 .466)" d="M55.38 122.5H55.38L120.09 84.21L100.83 78.91L135.83 49.5H135.83L141.49 44.74L149.86 128.5H45.24ZM51.94 120.76 51.93 120.9 51.63 120.76 45.38 126.01 53.64 43.5H138.26L128.12 49.5H128.12L73.89 81.58L92.48 86.69ZM136.65 56.65 113.43 76.16 135.31 82.18 67.17 122.5H143.24ZM116.33 49.5H59.06L52.79 112.2L79.87 89.45L58.67 83.62ZM78.5 37.5V33Q78.5 25.13 84.06 19.56Q89.63 14 97.5 14Q105.37 14 110.94 19.56Q116.5 25.13 116.5 33V37.5H110.5V33Q110.5 27.62 106.69 23.81Q102.88 20 97.5 20Q92.12 20 88.31 23.81Q84.5 27.62 84.5 33V37.5Z" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="3"/></g>
+</svg></div>
+  <div class="wrap">
+    <p class="tally"><b id="tally">Your bag is empty</b><span id="toFree">$1.99 flat, free over $25</span></p>
+    <button class="plain-btn" id="roadEmpty" type="button" aria-label="Empty the bag" hidden>Empty<span> the bag</span></button>
+    <a class="btn yellow" id="roadBtn" href="/app/" data-app>Get the app</a>
+  </div>
+</div>
+<p class="sr" id="say" aria-live="polite"></p>
+<script type="application/json" id="data">{"items":{"95":{"n":"Chicken Cup Noodles","s":"2.25 oz","c":99,"w":298,"h":348},"157":{"n":"Uncrustables PB&J","s":"2.4 oz","c":199,"w":301,"h":348},"1738":{"n":"Famous Amos","s":"2 oz","c":199,"w":245,"h":348},"1058":{"n":"Sour Patch Kids","s":"3.6 oz","c":299,"w":258,"h":348},"1066":{"n":"Cheerwine","s":"12 fl oz","c":99,"w":189,"h":348},"1248":{"n":"Dr Pepper","s":"12 fl oz","c":99,"w":189,"h":348},"42":{"n":"Red Bull","s":"8.4 fl oz","c":299,"w":135,"h":348},"1224":{"n":"Gatorade Fruit Punch","s":"20 fl oz","c":199,"w":152,"h":348},"230":{"n":"Advil","s":"2 Tablets","c":99,"w":304,"h":348},"1256":{"n":"Claritin 24 hour","s":"1 tablet","c":249,"w":250,"h":348},"205":{"n":"DayQuil Severe","s":"2 Capsules","c":249,"w":348,"h":347},"1043":{"n":"Liquid IV Lemon Lime","s":"1 packet","c":199,"w":100,"h":348},"54":{"n":"Tide Pods","s":"39 Pods","c":1299,"w":260,"h":348},"220":{"n":"iPhone charger","s":"12 ft, Lightning","c":899,"w":348,"h":321},"1153":{"n":"Colgate toothpaste","s":"1 tube (2.5 oz)","c":399,"w":348,"h":92},"1259":{"n":"Tampax Super","s":"10 tampons","c":599,"w":327,"h":348},"47":{"n":"Extra Spearmint gum","s":"15 Sticks","c":299,"w":348,"h":288},"670":{"n":"Totino's Pizza Rolls","s":"50 count","c":899,"w":348,"h":251},"1487":{"n":"Kettle corn popcorn","s":"6 bags","c":699,"w":348,"h":270},"48":{"n":"Peanut M&M's","s":"1.74 oz","c":299,"w":348,"h":172},"677":{"n":"Ben & Jerry's Cookie Dough","s":"1 Pint","c":799,"w":301,"h":348},"1621":{"n":"Buldak Spicy Ramen","s":"3.7 oz","c":349,"w":348,"h":327},"20":{"n":"Pop-Tarts Cherry","s":"2 Pop Tarts","c":99,"w":348,"h":207}},"hero":[1066,1058,42,677,1621,48,20,1224,1738,205,220,670],"nights":{"due":{"label":"Paper due 11:59","bag":{"42":1,"1058":1,"1738":1,"47":1},"text":"Paper due 11:59. Red Bull, Sour Patch, cookies, gum: $10.96 plus delivery, tax, and tip. Someone on a bike brings it. I'm not getting up."},"sick":{"label":"Sick","bag":{"205":1,"95":1,"1224":1,"1043":1},"text":"I'm sick. If you love me: DayQuil, noodles, Gatorade, Liquid IV. $9.45 delivered, plus tax and tip."},"movie":{"label":"Movie night","bag":{"670":1,"1487":1,"48":2,"1066":4},"text":"Movie at mine. Pizza rolls, popcorn, M&M's, 4 Cheerwines. $25.92 plus tax and tip, delivery's free. Who's in?"}}}</script>
+</main>
 <footer class="footer">
-  <div>
-    <strong>SPEEDI ⚡</strong>
-    <span>Chapel Hill, NC</span>
+  <div class="wrap">
+    <div class="who">
+      <p class="slogan">Every Need. Speed&nbsp;Guaranteed.</p>
+      <address>140 W Franklin St, Suite 160<br>Chapel Hill, NC 27514<br><a href="mailto:contact@speedi.delivery">contact@speedi.delivery</a></address>
+    </div>
+    <nav aria-label="Speedi">
+      <h2>Speedi</h2>
+      <ul>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#app">Speedi 2.0</a></li>
+        <li><a href="/work.html">Work here</a></li>
+        <li><a href="https://www.instagram.com/speedi.delivery/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Help">
+      <h2>Help</h2>
+      <ul>
+        <li><a href="/support.html">Support &amp; refunds</a></li>
+        <li><a href="/delete-account/">Delete your account</a></li>
+        <li><a href="/accessibility.html">Accessibility</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h2>Legal</h2>
+      <ul>
+        <li><a href="/terms.html">Terms of Use</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/applicant-privacy.html">Applicant privacy</a></li>
+      </ul>
+    </nav>
+    <p class="legal small">© <span data-year>2026</span> Speedi Delivery LLC</p>
   </div>
-  <nav class="footer-links" aria-label="Footer">
-    <a href="support.html">Support &amp; refunds</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Terms</a>
-    <a href="accessibility.html">Accessibility</a>
-    <a href="applicant-privacy.html">Applicant privacy</a>
-  </nav>
 </footer>
-
-<script src="script.js"></script>
+<script src="/script.js"></script>
 </body>
 </html>

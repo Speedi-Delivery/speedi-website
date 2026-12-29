@@ -10,4 +10,4 @@ python3 -m http.server 8741
 
 ## Deploy
 
-Deploys as-is on Vercel (framework preset: Other, no build command, output dir: root).
+Cloudflare Workers Builds deploys the `main` branch to www.speedi.delivery as static files. There is no build step.
